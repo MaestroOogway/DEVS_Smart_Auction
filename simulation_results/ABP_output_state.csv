@@ -1,0 +1,675 @@
+00:00:00:000
+State for model auctioneer_model is  | No products available. | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 0
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.3837 ] [ ID Product N°17 : 38.9175 ] [ ID Product N°97 : 18.1232 ] [ ID Product N°46 : 37.5072 ] [ ID Product N°8 : 9.8724 ] [ ID Product N°83 : 31.9674 ] [ ID Product N°45 : 9.64489 ] [ ID Product N°67 : 25.2612 ] [ ID Product N°13 : 24.7394 ] [ ID Product N°63 : 33.6119 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: 00:00:00:000
+00:00:00:000
+State for model auctioneer_model is  | No products available. | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 0
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.3837 ] [ ID Product N°17 : 38.9175 ] [ ID Product N°97 : 18.1232 ] [ ID Product N°46 : 37.5072 ] [ ID Product N°8 : 9.8724 ] [ ID Product N°83 : 31.9674 ] [ ID Product N°45 : 9.64489 ] [ ID Product N°67 : 25.2612 ] [ ID Product N°13 : 24.7394 ] [ ID Product N°63 : 33.6119 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: 00:00:00:000
+00:00:00:000
+State for model auctioneer_model is  | Current ProductID: 8 | Current BestPrice: 23.030001 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.3837 ] [ ID Product N°17 : 38.9175 ] [ ID Product N°97 : 18.1232 ] [ ID Product N°46 : 37.5072 ] [ ID Product N°8 : 9.8724 ] [ ID Product N°83 : 31.9674 ] [ ID Product N°45 : 9.64489 ] [ ID Product N°67 : 25.2612 ] [ ID Product N°13 : 24.7394 ] [ ID Product N°63 : 33.6119 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:00:05:000
+State for model auctioneer_model is  | Current ProductID: 8 | Current BestPrice: 23.030001 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.3837 ] [ ID Product N°17 : 38.9175 ] [ ID Product N°97 : 18.1232 ] [ ID Product N°46 : 37.5072 ] [ ID Product N°8 : 9.8724 ] [ ID Product N°83 : 31.9674 ] [ ID Product N°45 : 9.64489 ] [ ID Product N°67 : 25.2612 ] [ ID Product N°13 : 24.7394 ] [ ID Product N°63 : 33.6119 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:00:10:000
+State for model auctioneer_model is  | Current ProductID: 8 | Current BestPrice: 23.030001 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.3837 ] [ ID Product N°17 : 38.9175 ] [ ID Product N°97 : 18.1232 ] [ ID Product N°46 : 37.5072 ] [ ID Product N°8 : 9.8724 ] [ ID Product N°83 : 31.9674 ] [ ID Product N°45 : 9.64489 ] [ ID Product N°67 : 25.2612 ] [ ID Product N°13 : 24.7394 ] [ ID Product N°63 : 33.6119 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:00:15:000
+State for model auctioneer_model is  | Current ProductID: 13 | Current BestPrice: 41.340000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 19.3837 ] [ ID Product N°17 : 38.9175 ] [ ID Product N°97 : 18.1232 ] [ ID Product N°46 : 37.5072 ] [ ID Product N°8 : 9.8724 ] [ ID Product N°83 : 31.9674 ] [ ID Product N°45 : 9.64489 ] [ ID Product N°67 : 25.2612 ] [ ID Product N°13 : 24.7394 ] [ ID Product N°63 : 33.6119 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:00:20:000
+State for model auctioneer_model is  | Current ProductID: 13 | Current BestPrice: 41.340000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.3837 ] [ ID Product N°17 : 38.9175 ] [ ID Product N°97 : 18.1232 ] [ ID Product N°46 : 37.5072 ] [ ID Product N°8 : 9.8724 ] [ ID Product N°83 : 31.9674 ] [ ID Product N°45 : 9.64489 ] [ ID Product N°67 : 25.2612 ] [ ID Product N°13 : 24.7394 ] [ ID Product N°63 : 33.6119 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:00:25:000
+State for model auctioneer_model is  | Current ProductID: 13 | Current BestPrice: 41.340000 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 16.9723 ] [ ID Product N°17 : 34.076 ] [ ID Product N°97 : 15.8687 ] [ ID Product N°46 : 32.8412 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.9906 ] [ ID Product N°45 : 8.44504 ] [ ID Product N°67 : 22.1186 ] [ ID Product N°13 : 61.2857 ] [ ID Product N°63 : 29.4305 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:00:30:000
+State for model auctioneer_model is  | Current ProductID: 13 | Current BestPrice: 41.340000 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 16.9723 ] [ ID Product N°17 : 34.076 ] [ ID Product N°97 : 15.8687 ] [ ID Product N°46 : 32.8412 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.9906 ] [ ID Product N°45 : 8.44504 ] [ ID Product N°67 : 22.1186 ] [ ID Product N°13 : 61.2857 ] [ ID Product N°63 : 29.4305 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:00:35:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 11.990000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 16.9723 ] [ ID Product N°17 : 34.076 ] [ ID Product N°97 : 15.8687 ] [ ID Product N°46 : 32.8412 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.9906 ] [ ID Product N°45 : 8.44504 ] [ ID Product N°67 : 22.1186 ] [ ID Product N°13 : 61.2857 ] [ ID Product N°63 : 29.4305 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:00:40:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 11.990000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 16.9723 ] [ ID Product N°17 : 34.076 ] [ ID Product N°97 : 15.8687 ] [ ID Product N°46 : 32.8412 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.9906 ] [ ID Product N°45 : 8.44504 ] [ ID Product N°67 : 22.1186 ] [ ID Product N°13 : 61.2857 ] [ ID Product N°63 : 29.4305 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:00:45:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 11.990000 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:00:50:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 13.189000 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:00:55:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 13.189000 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:01:00:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 14.507900 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:01:05:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 14.507900 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:01:10:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 15.958691 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:01:15:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 15.958691 | numberRound: 3 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:01:20:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 17.554560 | numberRound: 4 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:01:25:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 17.554560 | numberRound: 4 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:01:30:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 19.310017 | numberRound: 5 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:01:35:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 19.310017 | numberRound: 5 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:01:40:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 21.241018 | numberRound: 6 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:01:45:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 21.241018 | numberRound: 6 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:01:50:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 23.365120 | numberRound: 7 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:01:55:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 23.365120 | numberRound: 7 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:02:00:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 25.701632 | numberRound: 8 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:02:05:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 25.701632 | numberRound: 8 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:02:10:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 28.271795 | numberRound: 9 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:02:15:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 28.271795 | numberRound: 9 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:02:20:000
+State for model auctioneer_model is  | Current ProductID: 17 | Current BestPrice: 28.271795 | numberRound: 10 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:02:25:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 3.000000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:02:30:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 3.000000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 15.5034 ] [ ID Product N°17 : 67.3214 ] [ ID Product N°97 : 14.4953 ] [ ID Product N°46 : 29.9989 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 25.568 ] [ ID Product N°45 : 7.71413 ] [ ID Product N°67 : 20.2043 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 26.8833 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:02:35:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 3.000000 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:02:40:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 3.300000 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:02:45:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 3.300000 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:02:50:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 3.630000 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:02:55:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 3.630000 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:03:00:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 3.993000 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:03:05:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 3.993000 | numberRound: 3 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:03:10:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 4.392300 | numberRound: 4 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:03:15:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 4.392300 | numberRound: 4 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:03:20:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 4.831530 | numberRound: 5 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:03:25:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 4.831530 | numberRound: 5 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:03:30:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 5.314682 | numberRound: 6 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:03:35:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 5.314682 | numberRound: 6 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:03:40:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 5.846151 | numberRound: 7 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:03:45:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 5.846151 | numberRound: 7 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:03:50:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 6.430766 | numberRound: 8 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:03:55:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 6.430766 | numberRound: 8 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:04:00:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 7.073843 | numberRound: 9 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:04:05:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 7.073843 | numberRound: 9 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:04:10:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 7.781227 | numberRound: 10 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:04:15:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 7.781227 | numberRound: 10 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:04:20:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 8.559349 | numberRound: 11 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:04:25:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 8.559349 | numberRound: 11 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:04:30:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 9.415284 | numberRound: 12 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:04:35:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 9.415284 | numberRound: 12 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:04:40:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 10.356812 | numberRound: 13 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:04:45:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 10.356812 | numberRound: 13 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:04:50:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 11.392494 | numberRound: 14 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:04:55:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 11.392494 | numberRound: 14 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:05:00:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 12.531744 | numberRound: 15 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:05:05:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 12.531744 | numberRound: 15 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:05:10:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 13.784919 | numberRound: 16 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:05:15:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 13.784919 | numberRound: 16 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:05:20:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 15.163411 | numberRound: 17 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:05:25:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 15.163411 | numberRound: 17 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:05:30:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 16.679752 | numberRound: 18 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:05:35:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 16.679752 | numberRound: 18 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:05:40:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 18.347727 | numberRound: 19 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:05:45:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 18.347727 | numberRound: 19 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:05:50:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 20.182499 | numberRound: 20 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:05:55:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 20.182499 | numberRound: 20 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:06:00:000
+State for model auctioneer_model is  | Current ProductID: 19 | Current BestPrice: 20.182499 | numberRound: 21 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:06:05:000
+State for model auctioneer_model is  | Current ProductID: 45 | Current BestPrice: 107.949997 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:06:10:000
+State for model auctioneer_model is  | Current ProductID: 45 | Current BestPrice: 107.949997 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 134.818 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 5.17744 ] [ ID Product N°46 : 10.715 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 9.13242 ] [ ID Product N°45 : 2.75534 ] [ ID Product N°67 : 7.21659 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 9.60222 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:06:15:000
+State for model auctioneer_model is  | Current ProductID: 45 | Current BestPrice: 107.949997 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.60822 ] [ ID Product N°46 : 5.39787 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 4.60061 ] [ ID Product N°45 : 138.155 ] [ ID Product N°67 : 3.63548 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 4.83728 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:06:20:000
+State for model auctioneer_model is  | Current ProductID: 45 | Current BestPrice: 107.949997 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.60822 ] [ ID Product N°46 : 5.39787 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 4.60061 ] [ ID Product N°45 : 138.155 ] [ ID Product N°67 : 3.63548 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 4.83728 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:06:25:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 12.000000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.60822 ] [ ID Product N°46 : 5.39787 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 4.60061 ] [ ID Product N°45 : 138.155 ] [ ID Product N°67 : 3.63548 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 4.83728 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:06:30:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 12.000000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.60822 ] [ ID Product N°46 : 5.39787 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 4.60061 ] [ ID Product N°45 : 138.155 ] [ ID Product N°67 : 3.63548 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 4.83728 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:06:35:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 12.000000 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:06:40:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 13.200000 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:06:45:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 13.200000 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:06:50:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 14.520000 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:06:55:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 14.520000 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:07:00:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 15.971999 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:07:05:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 15.971999 | numberRound: 3 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:07:10:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 17.569199 | numberRound: 4 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:07:15:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 17.569199 | numberRound: 4 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:07:20:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 19.326118 | numberRound: 5 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:07:25:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 19.326118 | numberRound: 5 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:07:30:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 21.258730 | numberRound: 6 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:07:35:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 21.258730 | numberRound: 6 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:07:40:000
+State for model auctioneer_model is  | Current ProductID: 46 | Current BestPrice: 21.258730 | numberRound: 7 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:07:45:000
+State for model auctioneer_model is  | Current ProductID: 63 | Current BestPrice: 35.990002 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:07:50:000
+State for model auctioneer_model is  | Current ProductID: 63 | Current BestPrice: 35.990002 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.84779 ] [ ID Product N°46 : 22.1377 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 8.55096 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 6.75712 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 8.99085 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:07:55:000
+State for model auctioneer_model is  | Current ProductID: 63 | Current BestPrice: 35.990002 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 1.27816 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 2.25453 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 1.78157 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 24.7114 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:08:00:000
+State for model auctioneer_model is  | Current ProductID: 63 | Current BestPrice: 35.990002 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 1.27816 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 2.25453 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 1.78157 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 24.7114 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:08:05:000
+State for model auctioneer_model is  | Current ProductID: 67 | Current BestPrice: 15.590000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 1.27816 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 2.25453 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 1.78157 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 24.7114 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:08:10:000
+State for model auctioneer_model is  | Current ProductID: 67 | Current BestPrice: 15.590000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 1.27816 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 2.25453 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 1.78157 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 24.7114 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:08:15:000
+State for model auctioneer_model is  | Current ProductID: 67 | Current BestPrice: 15.590000 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.51193 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 7.95854 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 17.5552 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:08:20:000
+State for model auctioneer_model is  | Current ProductID: 67 | Current BestPrice: 17.149000 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.51193 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 7.95854 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 17.5552 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:08:25:000
+State for model auctioneer_model is  | Current ProductID: 67 | Current BestPrice: 17.149000 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.51193 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 7.95854 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 17.5552 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:08:30:000
+State for model auctioneer_model is  | Current ProductID: 67 | Current BestPrice: 18.863899 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.51193 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 7.95854 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 17.5552 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:08:35:000
+State for model auctioneer_model is  | Current ProductID: 67 | Current BestPrice: 18.863899 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.51193 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 7.95854 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 17.5552 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:08:40:000
+State for model auctioneer_model is  | Current ProductID: 67 | Current BestPrice: 18.863899 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.51193 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 7.95854 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 17.5552 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:08:45:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 9.480000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.51193 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 7.95854 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 17.5552 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:08:50:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 9.480000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 4.51193 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 7.95854 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 17.5552 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:08:55:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 9.480000 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:09:00:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 10.427999 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:09:05:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 10.427999 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:09:10:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 11.470799 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:09:15:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 11.470799 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:09:20:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 12.617880 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:09:25:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 12.617880 | numberRound: 3 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:09:30:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 13.879668 | numberRound: 4 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:09:35:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 13.879668 | numberRound: 4 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:09:40:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 15.267635 | numberRound: 5 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:09:45:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 15.267635 | numberRound: 5 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:09:50:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 16.794399 | numberRound: 6 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:09:55:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 16.794399 | numberRound: 6 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:10:00:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 18.473839 | numberRound: 7 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:10:05:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 18.473839 | numberRound: 7 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:10:10:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 20.321222 | numberRound: 8 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:10:15:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 20.321222 | numberRound: 8 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:10:20:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 22.353344 | numberRound: 9 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:10:25:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 22.353344 | numberRound: 9 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:10:30:000
+State for model auctioneer_model is  | Current ProductID: 83 | Current BestPrice: 22.353344 | numberRound: 10 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:10:35:000
+State for model auctioneer_model is  | Current ProductID: 97 | Current BestPrice: 129.570007 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:10:40:000
+State for model auctioneer_model is  | Current ProductID: 97 | Current BestPrice: 129.570007 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 2.35461 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 27.6711 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:10:45:000
+State for model auctioneer_model is  | Current ProductID: 97 | Current BestPrice: 129.570007 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 7.67237 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 0 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:10:50:000
+State for model auctioneer_model is  | Current ProductID: 97 | Current BestPrice: 129.570007 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 7.67237 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 0 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:10:55:000
+State for model auctioneer_model is  | No products available. | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 0
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 7.67237 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 0 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf
+00:11:00:000
+State for model auctioneer_model is  | No products available. | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 0
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 0 ] [ ID Product N°17 : 0 ] [ ID Product N°97 : 7.67237 ] [ ID Product N°46 : 0 ] [ ID Product N°8 : 0 ] [ ID Product N°83 : 0 ] [ ID Product N°45 : 0 ] [ ID Product N°67 : 0 ] [ ID Product N°13 : 0 ] [ ID Product N°63 : 0 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | ReservePrices: [ ID Product N°19 : 19.033 ] [ ID Product N°17 : 27.1652 ] [ ID Product N°97 : 29.613 ] [ ID Product N°46 : 21.1585 ] [ ID Product N°8 : 12.5161 ] [ ID Product N°83 : 22.3241 ] [ ID Product N°45 : 2.86524 ] [ ID Product N°67 : 30.208 ] [ ID Product N°13 : 3.95289 ] [ ID Product N°63 : 4.76428 ] 
+State for model input_reader is next time: inf

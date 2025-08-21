@@ -1,0 +1,72 @@
+00:00:00:000
+State for model initialPI_reader is next time: 00:00:00:000
+State for model bidOffer_reader is next time: 00:00:00:000
+State for model auctioneer_model is  | No products available. | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 0 | modelState: 0
+00:00:00:000
+State for model initialPI_reader is next time: 00:00:00:000
+State for model bidOffer_reader is next time: 00:00:05:000
+State for model auctioneer_model is  | No products available. | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 0 | modelState: 0
+00:00:00:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: 00:00:05:000
+State for model auctioneer_model is  | ProductID: 1 | BestPrice: 300 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | modelState: 1
+00:00:01:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: 00:00:05:000
+State for model auctioneer_model is  | ProductID: 1 | BestPrice: 300 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1 | modelState: 0
+00:00:05:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: 00:00:05:000
+State for model auctioneer_model is  | ProductID: 1 | BestPrice: 330 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1 | modelState: 1
+00:00:06:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: 00:00:05:000
+State for model auctioneer_model is  | ProductID: 1 | BestPrice: 330 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1 | modelState: 0
+00:00:10:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: 00:00:10:000
+State for model auctioneer_model is  | ProductID: 1 | BestPrice: 330 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1 | modelState: 1
+00:00:11:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: 00:00:10:000
+State for model auctioneer_model is  | ProductID: 2 | BestPrice: 620 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1 | modelState: 0
+00:00:20:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: 00:00:05:000
+State for model auctioneer_model is  | ProductID: 2 | BestPrice: 682 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1 | modelState: 1
+00:00:21:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: 00:00:05:000
+State for model auctioneer_model is  | ProductID: 2 | BestPrice: 682 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1 | modelState: 0
+00:00:25:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: 00:01:25:000
+State for model auctioneer_model is  | ProductID: 2 | BestPrice: 682 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1 | modelState: 1
+00:00:26:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: 00:01:25:000
+State for model auctioneer_model is  | ProductID: 3 | BestPrice: 765 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1 | modelState: 0
+00:01:50:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: 00:00:05:000
+State for model auctioneer_model is  | ProductID: 3 | BestPrice: 841.5 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1 | modelState: 1
+00:01:51:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: 00:00:05:000
+State for model auctioneer_model is  | ProductID: 3 | BestPrice: 841.5 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1 | modelState: 0
+00:01:55:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: 00:00:05:000
+State for model auctioneer_model is  | ProductID: 3 | BestPrice: 925.65 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1 | modelState: 1
+00:01:56:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: 00:00:05:000
+State for model auctioneer_model is  | ProductID: 3 | BestPrice: 925.65 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1 | modelState: 0
+00:02:00:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: inf
+State for model auctioneer_model is  | ProductID: 3 | BestPrice: 925.65 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1 | modelState: 1
+00:02:01:000
+State for model initialPI_reader is next time: inf
+State for model bidOffer_reader is next time: inf
+State for model auctioneer_model is  | ProductID: 4 | BestPrice: 120 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1 | modelState: 0

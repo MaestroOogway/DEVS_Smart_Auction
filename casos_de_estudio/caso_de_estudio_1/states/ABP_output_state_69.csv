@@ -1,0 +1,1315 @@
+00:00:00:000
+State for model auctioneer_model is  | No products available. | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 0 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: 
+State for model input_reader is next time: 00:00:00:000
+00:00:00:000
+State for model auctioneer_model is  | No products available. | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 0 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: 
+State for model input_reader is next time: 00:00:00:000
+00:00:00:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 16.788000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: 
+State for model input_reader is next time: inf
+00:00:05:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 16.788000 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.0669784 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:00:10:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 20.150000 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.0669784 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:00:15:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 20.150000 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.121276 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:00:20:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 24.180000 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.121276 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:00:25:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 24.180000 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.177093 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:00:30:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 29.020000 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.177093 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:00:35:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 29.020000 | numberRound: 3 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.238169 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:00:40:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 34.820000 | numberRound: 4 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.238169 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:00:45:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 34.820000 | numberRound: 4 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.298118 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:00:50:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 41.779999 | numberRound: 5 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.298118 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:00:55:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 41.779999 | numberRound: 5 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.348322 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:01:00:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 50.139999 | numberRound: 6 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.348322 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:01:05:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 50.139999 | numberRound: 6 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.421154 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:01:10:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 60.169998 | numberRound: 7 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.421154 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:01:15:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 60.169998 | numberRound: 7 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.489773 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:01:20:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 72.199997 | numberRound: 8 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.489773 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:01:25:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 72.199997 | numberRound: 8 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.553817 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:01:30:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 86.639999 | numberRound: 9 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.553817 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:01:35:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 86.639999 | numberRound: 9 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.622676 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:01:40:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 104.000000 | numberRound: 10 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.622676 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:01:45:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 104.000000 | numberRound: 10 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.685796 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:01:50:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 114.400002 | numberRound: 11 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.685796 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:01:55:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 114.400002 | numberRound: 11 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.759891 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:02:00:000
+State for model auctioneer_model is  | Current ProductID: 7 | Current BestPrice: 114.400002 | numberRound: 12 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 791.678 | Utility: 0 | N: 0 | Anxiety: 0.759891 | Frustration: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 0 | Purchased: [] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:02:05:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 14.988000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 1
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.759891 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:02:10:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 14.988000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.759891 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°7 : 124 ] [ Alpha N°7 : 0.75 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°7 : 114 ] [ Alpha N°7 : 0.75 ] 
+State for model input_reader is next time: inf
+00:02:15:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 14.988000 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.071756 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:02:20:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 17.990000 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.071756 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:02:25:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 17.990000 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.140245 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:02:30:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 21.590000 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.140245 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:02:35:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 21.590000 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.202671 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:02:40:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 25.910000 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.202671 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:02:45:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 25.910000 | numberRound: 3 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.272817 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:02:50:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 31.090000 | numberRound: 4 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.272817 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:02:55:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 31.090000 | numberRound: 4 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.331065 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:03:00:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 37.310001 | numberRound: 5 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.331065 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:03:05:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 37.310001 | numberRound: 5 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.399299 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:03:10:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 44.770000 | numberRound: 6 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.399299 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:03:15:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 44.770000 | numberRound: 6 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.468028 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:03:20:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 53.720001 | numberRound: 7 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.468028 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:03:25:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 53.720001 | numberRound: 7 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.519951 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:03:30:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 64.459999 | numberRound: 8 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.519951 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:03:35:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 64.459999 | numberRound: 8 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.585113 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:03:40:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 77.349998 | numberRound: 9 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.585113 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:03:45:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 77.349998 | numberRound: 9 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.649197 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:03:50:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 92.820000 | numberRound: 10 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.649197 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:03:55:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 92.820000 | numberRound: 10 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.718821 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:04:00:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 111.400002 | numberRound: 11 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.718821 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:04:05:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 111.400002 | numberRound: 11 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.77692 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:04:10:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 122.500000 | numberRound: 12 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.77692 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:04:15:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 122.500000 | numberRound: 12 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.845886 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:04:20:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 134.800003 | numberRound: 13 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.845886 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:04:25:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 134.800003 | numberRound: 13 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.917919 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:04:30:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 148.300003 | numberRound: 14 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.917919 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:04:35:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 148.300003 | numberRound: 14 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.976848 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:04:40:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 163.100006 | numberRound: 15 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 0.976848 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:04:45:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 163.100006 | numberRound: 15 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 1 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:04:50:000
+State for model auctioneer_model is  | Current ProductID: 14 | Current BestPrice: 163.100006 | numberRound: 16 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 677.278 | Utility: 0.035 | N: 1 | Anxiety: 1 | Frustration: 0 | Purchased: [1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 1 | Purchased: [0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:04:55:000
+State for model auctioneer_model is  | Current ProductID: 24 | Current BestPrice: 35.987999 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 2
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | TotalBudget: 514.177 | Utility: 0.083 | N: 2 | Anxiety: 1 | Frustration: 0 | Purchased: [1, 1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | TotalBudget: 722.333 | Utility: 0 | N: 2 | Purchased: [0, 0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:05:00:000
+State for model auctioneer_model is  | Current ProductID: 24 | Current BestPrice: 35.987999 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 3
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 514.177 | Utility: 0.083 | N: 2 | Anxiety: 1 | Frustration: 0 | Purchased: [1, 1] | ReservePrice for Current Product: [ ID Product N°14 : 228 ] [ Alpha N°14 : 0.9 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 2 | Purchased: [0, 0] | ReservePrice for Current Product: [ ID Product N°14 : 162 ] [ Alpha N°14 : 0.9 ] 
+State for model input_reader is next time: inf
+00:05:05:000
+State for model auctioneer_model is  | Current ProductID: 24 | Current BestPrice: 35.987999 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 3
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 514.177 | Utility: 0.083 | N: 2 | Anxiety: 0.0651157 | Frustration: 0 | Purchased: [1, 1] | ReservePrice for Current Product: [ ID Product N°24 : 70.6 ] [ Alpha N°24 : 0.23 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 2 | Purchased: [0, 0] | ReservePrice for Current Product: [ ID Product N°24 : 53.2 ] [ Alpha N°24 : 0.23 ] 
+State for model input_reader is next time: inf
+00:05:10:000
+State for model auctioneer_model is  | Current ProductID: 24 | Current BestPrice: 43.189999 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 3
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 514.177 | Utility: 0.083 | N: 2 | Anxiety: 0.0651157 | Frustration: 0 | Purchased: [1, 1] | ReservePrice for Current Product: [ ID Product N°24 : 70.6 ] [ Alpha N°24 : 0.23 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 2 | Purchased: [0, 0] | ReservePrice for Current Product: [ ID Product N°24 : 53.2 ] [ Alpha N°24 : 0.23 ] 
+State for model input_reader is next time: inf
+00:05:15:000
+State for model auctioneer_model is  | Current ProductID: 24 | Current BestPrice: 43.189999 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 3
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 514.177 | Utility: 0.083 | N: 2 | Anxiety: 0.129916 | Frustration: 0 | Purchased: [1, 1] | ReservePrice for Current Product: [ ID Product N°24 : 70.6 ] [ Alpha N°24 : 0.23 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 2 | Purchased: [0, 0] | ReservePrice for Current Product: [ ID Product N°24 : 53.2 ] [ Alpha N°24 : 0.23 ] 
+State for model input_reader is next time: inf
+00:05:20:000
+State for model auctioneer_model is  | Current ProductID: 24 | Current BestPrice: 51.830002 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 3
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 514.177 | Utility: 0.083 | N: 2 | Anxiety: 0.129916 | Frustration: 0 | Purchased: [1, 1] | ReservePrice for Current Product: [ ID Product N°24 : 70.6 ] [ Alpha N°24 : 0.23 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 2 | Purchased: [0, 0] | ReservePrice for Current Product: [ ID Product N°24 : 53.2 ] [ Alpha N°24 : 0.23 ] 
+State for model input_reader is next time: inf
+00:05:25:000
+State for model auctioneer_model is  | Current ProductID: 24 | Current BestPrice: 51.830002 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 3
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 514.177 | Utility: 0.083 | N: 2 | Anxiety: 0.189176 | Frustration: 0 | Purchased: [1, 1] | ReservePrice for Current Product: [ ID Product N°24 : 70.6 ] [ Alpha N°24 : 0.23 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 2 | Purchased: [0, 0] | ReservePrice for Current Product: [ ID Product N°24 : 53.2 ] [ Alpha N°24 : 0.23 ] 
+State for model input_reader is next time: inf
+00:05:30:000
+State for model auctioneer_model is  | Current ProductID: 24 | Current BestPrice: 62.200001 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 3
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 514.177 | Utility: 0.083 | N: 2 | Anxiety: 0.189176 | Frustration: 0 | Purchased: [1, 1] | ReservePrice for Current Product: [ ID Product N°24 : 70.6 ] [ Alpha N°24 : 0.23 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 2 | Purchased: [0, 0] | ReservePrice for Current Product: [ ID Product N°24 : 53.2 ] [ Alpha N°24 : 0.23 ] 
+State for model input_reader is next time: inf
+00:05:35:000
+State for model auctioneer_model is  | Current ProductID: 24 | Current BestPrice: 62.200001 | numberRound: 3 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 3
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 514.177 | Utility: 0.083 | N: 2 | Anxiety: 0.263841 | Frustration: 0 | Purchased: [1, 1] | ReservePrice for Current Product: [ ID Product N°24 : 70.6 ] [ Alpha N°24 : 0.23 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 2 | Purchased: [0, 0] | ReservePrice for Current Product: [ ID Product N°24 : 53.2 ] [ Alpha N°24 : 0.23 ] 
+State for model input_reader is next time: inf
+00:05:40:000
+State for model auctioneer_model is  | Current ProductID: 24 | Current BestPrice: 62.200001 | numberRound: 4 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 3
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 514.177 | Utility: 0.083 | N: 2 | Anxiety: 0.263841 | Frustration: 0 | Purchased: [1, 1] | ReservePrice for Current Product: [ ID Product N°24 : 70.6 ] [ Alpha N°24 : 0.23 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 2 | Purchased: [0, 0] | ReservePrice for Current Product: [ ID Product N°24 : 53.2 ] [ Alpha N°24 : 0.23 ] 
+State for model input_reader is next time: inf
+00:05:45:000
+State for model auctioneer_model is  | Current ProductID: 28 | Current BestPrice: 29.988001 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 3
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | TotalBudget: 451.977 | Utility: 0.091 | N: 3 | Anxiety: 0.263841 | Frustration: 0 | Purchased: [1, 1, 1] | ReservePrice for Current Product: [ ID Product N°24 : 70.6 ] [ Alpha N°24 : 0.23 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | TotalBudget: 722.333 | Utility: 0 | N: 3 | Purchased: [0, 0, 0] | ReservePrice for Current Product: [ ID Product N°24 : 53.2 ] [ Alpha N°24 : 0.23 ] 
+State for model input_reader is next time: inf
+00:05:50:000
+State for model auctioneer_model is  | Current ProductID: 28 | Current BestPrice: 29.988001 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 4
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.091 | N: 3 | Anxiety: 0.263841 | Frustration: 0 | Purchased: [1, 1, 1] | ReservePrice for Current Product: [ ID Product N°24 : 70.6 ] [ Alpha N°24 : 0.23 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 3 | Purchased: [0, 0, 0] | ReservePrice for Current Product: [ ID Product N°24 : 53.2 ] [ Alpha N°24 : 0.23 ] 
+State for model input_reader is next time: inf
+00:05:55:000
+State for model auctioneer_model is  | Current ProductID: 28 | Current BestPrice: 29.988001 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 4
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.091 | N: 3 | Anxiety: 0.0631651 | Frustration: 0 | Purchased: [1, 1, 1] | ReservePrice for Current Product: [ ID Product N°28 : 74.4 ] [ Alpha N°28 : 0.39 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 3 | Purchased: [0, 0, 0] | ReservePrice for Current Product: [ ID Product N°28 : 97.5 ] [ Alpha N°28 : 0.39 ] 
+State for model input_reader is next time: inf
+00:06:00:000
+State for model auctioneer_model is  | Current ProductID: 28 | Current BestPrice: 35.990002 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 4
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.091 | N: 3 | Anxiety: 0.0631651 | Frustration: 0 | Purchased: [1, 1, 1] | ReservePrice for Current Product: [ ID Product N°28 : 74.4 ] [ Alpha N°28 : 0.39 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 3 | Purchased: [0, 0, 0] | ReservePrice for Current Product: [ ID Product N°28 : 97.5 ] [ Alpha N°28 : 0.39 ] 
+State for model input_reader is next time: inf
+00:06:05:000
+State for model auctioneer_model is  | Current ProductID: 28 | Current BestPrice: 35.990002 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 4
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.091 | N: 3 | Anxiety: 0.126515 | Frustration: 0 | Purchased: [1, 1, 1] | ReservePrice for Current Product: [ ID Product N°28 : 74.4 ] [ Alpha N°28 : 0.39 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 3 | Purchased: [0, 0, 0] | ReservePrice for Current Product: [ ID Product N°28 : 97.5 ] [ Alpha N°28 : 0.39 ] 
+State for model input_reader is next time: inf
+00:06:10:000
+State for model auctioneer_model is  | Current ProductID: 28 | Current BestPrice: 43.189999 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 4
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.091 | N: 3 | Anxiety: 0.126515 | Frustration: 0 | Purchased: [1, 1, 1] | ReservePrice for Current Product: [ ID Product N°28 : 74.4 ] [ Alpha N°28 : 0.39 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 3 | Purchased: [0, 0, 0] | ReservePrice for Current Product: [ ID Product N°28 : 97.5 ] [ Alpha N°28 : 0.39 ] 
+State for model input_reader is next time: inf
+00:06:15:000
+State for model auctioneer_model is  | Current ProductID: 28 | Current BestPrice: 43.189999 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 4
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.091 | N: 3 | Anxiety: 0.182142 | Frustration: 0 | Purchased: [1, 1, 1] | ReservePrice for Current Product: [ ID Product N°28 : 74.4 ] [ Alpha N°28 : 0.39 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 3 | Purchased: [0, 0, 0] | ReservePrice for Current Product: [ ID Product N°28 : 97.5 ] [ Alpha N°28 : 0.39 ] 
+State for model input_reader is next time: inf
+00:06:20:000
+State for model auctioneer_model is  | Current ProductID: 28 | Current BestPrice: 51.830002 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 4
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.091 | N: 3 | Anxiety: 0.182142 | Frustration: 0 | Purchased: [1, 1, 1] | ReservePrice for Current Product: [ ID Product N°28 : 74.4 ] [ Alpha N°28 : 0.39 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 3 | Purchased: [0, 0, 0] | ReservePrice for Current Product: [ ID Product N°28 : 97.5 ] [ Alpha N°28 : 0.39 ] 
+State for model input_reader is next time: inf
+00:06:25:000
+State for model auctioneer_model is  | Current ProductID: 28 | Current BestPrice: 51.830002 | numberRound: 3 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 4
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.091 | N: 3 | Anxiety: 0.252812 | Frustration: 0 | Purchased: [1, 1, 1] | ReservePrice for Current Product: [ ID Product N°28 : 74.4 ] [ Alpha N°28 : 0.39 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 3 | Purchased: [0, 0, 0] | ReservePrice for Current Product: [ ID Product N°28 : 97.5 ] [ Alpha N°28 : 0.39 ] 
+State for model input_reader is next time: inf
+00:06:30:000
+State for model auctioneer_model is  | Current ProductID: 28 | Current BestPrice: 62.200001 | numberRound: 4 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 4
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.091 | N: 3 | Anxiety: 0.252812 | Frustration: 0 | Purchased: [1, 1, 1] | ReservePrice for Current Product: [ ID Product N°28 : 74.4 ] [ Alpha N°28 : 0.39 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 3 | Purchased: [0, 0, 0] | ReservePrice for Current Product: [ ID Product N°28 : 97.5 ] [ Alpha N°28 : 0.39 ] 
+State for model input_reader is next time: inf
+00:06:35:000
+State for model auctioneer_model is  | Current ProductID: 28 | Current BestPrice: 62.200001 | numberRound: 4 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 4
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.091 | N: 3 | Anxiety: 0.311298 | Frustration: 0 | Purchased: [1, 1, 1] | ReservePrice for Current Product: [ ID Product N°28 : 74.4 ] [ Alpha N°28 : 0.39 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 3 | Purchased: [0, 0, 0] | ReservePrice for Current Product: [ ID Product N°28 : 97.5 ] [ Alpha N°28 : 0.39 ] 
+State for model input_reader is next time: inf
+00:06:40:000
+State for model auctioneer_model is  | Current ProductID: 28 | Current BestPrice: 74.639999 | numberRound: 5 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 4
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.091 | N: 3 | Anxiety: 0.311298 | Frustration: 0 | Purchased: [1, 1, 1] | ReservePrice for Current Product: [ ID Product N°28 : 74.4 ] [ Alpha N°28 : 0.39 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 3 | Purchased: [0, 0, 0] | ReservePrice for Current Product: [ ID Product N°28 : 97.5 ] [ Alpha N°28 : 0.39 ] 
+State for model input_reader is next time: inf
+00:06:45:000
+State for model auctioneer_model is  | Current ProductID: 28 | Current BestPrice: 74.639999 | numberRound: 5 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 4
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.091 | N: 3 | Anxiety: 0.311298 | Frustration: 0 | Purchased: [1, 1, 1] | ReservePrice for Current Product: [ ID Product N°28 : 74.4 ] [ Alpha N°28 : 0.39 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 3 | Purchased: [0, 0, 0] | ReservePrice for Current Product: [ ID Product N°28 : 97.5 ] [ Alpha N°28 : 0.39 ] 
+State for model input_reader is next time: inf
+00:06:50:000
+State for model auctioneer_model is  | Current ProductID: 28 | Current BestPrice: 74.639999 | numberRound: 6 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 4
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.091 | N: 3 | Anxiety: 0.311298 | Frustration: 0 | Purchased: [1, 1, 1] | ReservePrice for Current Product: [ ID Product N°28 : 74.4 ] [ Alpha N°28 : 0.39 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 722.333 | Utility: 0 | N: 3 | Purchased: [0, 0, 0] | ReservePrice for Current Product: [ ID Product N°28 : 97.5 ] [ Alpha N°28 : 0.39 ] 
+State for model input_reader is next time: inf
+00:06:55:000
+State for model auctioneer_model is  | Current ProductID: 30 | Current BestPrice: 227.880005 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 4
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | TotalBudget: 451.977 | Utility: 0.086 | N: 4 | Anxiety: 0.311298 | Frustration: 0.217 | Purchased: [1, 1, 1, 0] | ReservePrice for Current Product: [ ID Product N°28 : 74.4 ] [ Alpha N°28 : 0.39 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | TotalBudget: 647.693 | Utility: 0.012 | N: 4 | Purchased: [0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°28 : 97.5 ] [ Alpha N°28 : 0.39 ] 
+State for model input_reader is next time: inf
+00:07:00:000
+State for model auctioneer_model is  | Current ProductID: 30 | Current BestPrice: 227.880005 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 5
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.086 | N: 4 | Anxiety: 0.311298 | Frustration: 0.217 | Purchased: [1, 1, 1, 0] | ReservePrice for Current Product: [ ID Product N°28 : 74.4 ] [ Alpha N°28 : 0.39 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 4 | Purchased: [0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°28 : 97.5 ] [ Alpha N°28 : 0.39 ] 
+State for model input_reader is next time: inf
+00:07:05:000
+State for model auctioneer_model is  | Current ProductID: 30 | Current BestPrice: 227.880005 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 5
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.086 | N: 4 | Anxiety: 0 | Frustration: 0.217 | Purchased: [1, 1, 1, 0] | ReservePrice for Current Product: [ ID Product N°30 : 104 ] [ Alpha N°30 : 0.41 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 4 | Purchased: [0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°30 : 106 ] [ Alpha N°30 : 0.41 ] 
+State for model input_reader is next time: inf
+00:07:10:000
+State for model auctioneer_model is  | Current ProductID: 30 | Current BestPrice: 227.880005 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 5
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.086 | N: 4 | Anxiety: 0 | Frustration: 0.217 | Purchased: [1, 1, 1, 0] | ReservePrice for Current Product: [ ID Product N°30 : 104 ] [ Alpha N°30 : 0.41 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 4 | Purchased: [0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°30 : 106 ] [ Alpha N°30 : 0.41 ] 
+State for model input_reader is next time: inf
+00:07:15:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 11.988000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 5
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°30 : 104 ] [ Alpha N°30 : 0.41 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°30 : 106 ] [ Alpha N°30 : 0.41 ] 
+State for model input_reader is next time: inf
+00:07:20:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 11.988000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°30 : 104 ] [ Alpha N°30 : 0.41 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°30 : 106 ] [ Alpha N°30 : 0.41 ] 
+State for model input_reader is next time: inf
+00:07:25:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 11.988000 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.0723325 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:07:30:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 14.390000 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.0723325 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:07:35:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 14.390000 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.135443 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:07:40:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 17.270000 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.135443 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:07:45:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 17.270000 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.195398 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:07:50:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 20.719999 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.195398 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:07:55:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 20.719999 | numberRound: 3 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.259953 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:08:00:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 24.860001 | numberRound: 4 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.259953 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:08:05:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 24.860001 | numberRound: 4 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.328885 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:08:10:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 29.830000 | numberRound: 5 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.328885 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:08:15:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 29.830000 | numberRound: 5 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.378947 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:08:20:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 35.799999 | numberRound: 6 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.378947 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:08:25:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 35.799999 | numberRound: 6 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.446552 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:08:30:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 42.959999 | numberRound: 7 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.446552 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:08:35:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 42.959999 | numberRound: 7 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.509663 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:08:40:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 51.549999 | numberRound: 8 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.509663 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:08:45:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 51.549999 | numberRound: 8 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.56028 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:08:50:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 61.860001 | numberRound: 9 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.56028 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:08:55:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 61.860001 | numberRound: 9 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.626289 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:09:00:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 74.230003 | numberRound: 10 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.626289 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:09:05:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 74.230003 | numberRound: 10 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.626289 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:09:10:000
+State for model auctioneer_model is  | Current ProductID: 48 | Current BestPrice: 74.230003 | numberRound: 11 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.083 | N: 5 | Anxiety: 0.626289 | Frustration: 0.38 | Purchased: [1, 1, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 647.693 | Utility: 0.012 | N: 5 | Purchased: [0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:09:15:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 16.188000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 6
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.626289 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:09:20:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 16.188000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.626289 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°48 : 68.6 ] [ Alpha N°48 : 0.24 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°48 : 74.4 ] [ Alpha N°48 : 0.24 ] 
+State for model input_reader is next time: inf
+00:09:25:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 16.188000 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.0667963 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:09:30:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 19.430000 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.0667963 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:09:35:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 19.430000 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.124425 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:09:40:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 23.320000 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.124425 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:09:45:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 23.320000 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.195044 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:09:50:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 27.980000 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.195044 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:09:55:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 27.980000 | numberRound: 3 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.26209 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:10:00:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 33.580002 | numberRound: 4 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.26209 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:10:05:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 33.580002 | numberRound: 4 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.313646 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:10:10:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 40.299999 | numberRound: 5 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.313646 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:10:15:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 40.299999 | numberRound: 5 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.367612 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:10:20:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 48.360001 | numberRound: 6 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.367612 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:10:25:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 48.360001 | numberRound: 6 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.434856 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:10:30:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 58.029999 | numberRound: 7 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.434856 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:10:35:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 58.029999 | numberRound: 7 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.495109 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:10:40:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 69.639999 | numberRound: 8 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.495109 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:10:45:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 69.639999 | numberRound: 8 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.565383 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:10:50:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 83.570000 | numberRound: 9 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.565383 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:10:55:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 83.570000 | numberRound: 9 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.618045 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:11:00:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 100.300003 | numberRound: 10 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.618045 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:11:05:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 100.300003 | numberRound: 10 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.680205 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:11:10:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 110.300003 | numberRound: 11 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.680205 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:11:15:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 110.300003 | numberRound: 11 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.735016 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:11:20:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 121.300003 | numberRound: 12 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.735016 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:11:25:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 121.300003 | numberRound: 12 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.799554 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:11:30:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 133.399994 | numberRound: 13 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.799554 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:11:35:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 133.399994 | numberRound: 13 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.864014 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:11:40:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 146.699997 | numberRound: 14 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.864014 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:11:45:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 146.699997 | numberRound: 14 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.915343 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:11:50:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 161.399994 | numberRound: 15 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.915343 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:11:55:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 161.399994 | numberRound: 15 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.979437 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:12:00:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 177.500000 | numberRound: 16 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 0.979437 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:12:05:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 177.500000 | numberRound: 16 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 1 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:12:10:000
+State for model auctioneer_model is  | Current ProductID: 51 | Current BestPrice: 177.500000 | numberRound: 17 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 451.977 | Utility: 0.067 | N: 6 | Anxiety: 1 | Frustration: 0.548 | Purchased: [1, 1, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 6 | Purchased: [0, 0, 0, 1, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:12:15:000
+State for model auctioneer_model is  | Current ProductID: 64 | Current BestPrice: 59.987999 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 7
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | TotalBudget: 274.477 | Utility: 0.1 | N: 7 | Anxiety: 1 | Frustration: 0.487 | Purchased: [1, 1, 1, 0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | TotalBudget: 573.463 | Utility: 0.021 | N: 7 | Purchased: [0, 0, 0, 1, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:12:20:000
+State for model auctioneer_model is  | Current ProductID: 64 | Current BestPrice: 59.987999 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 8
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.1 | N: 7 | Anxiety: 1 | Frustration: 0.487 | Purchased: [1, 1, 1, 0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°51 : 214 ] [ Alpha N°51 : 0.54 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 7 | Purchased: [0, 0, 0, 1, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°51 : 167 ] [ Alpha N°51 : 0.54 ] 
+State for model input_reader is next time: inf
+00:12:25:000
+State for model auctioneer_model is  | Current ProductID: 64 | Current BestPrice: 59.987999 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 8
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.1 | N: 7 | Anxiety: 0.0646967 | Frustration: 0.487 | Purchased: [1, 1, 1, 0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°64 : 105 ] [ Alpha N°64 : 0.26 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 7 | Purchased: [0, 0, 0, 1, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°64 : 114 ] [ Alpha N°64 : 0.26 ] 
+State for model input_reader is next time: inf
+00:12:30:000
+State for model auctioneer_model is  | Current ProductID: 64 | Current BestPrice: 71.989998 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 8
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.1 | N: 7 | Anxiety: 0.0646967 | Frustration: 0.487 | Purchased: [1, 1, 1, 0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°64 : 105 ] [ Alpha N°64 : 0.26 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 7 | Purchased: [0, 0, 0, 1, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°64 : 114 ] [ Alpha N°64 : 0.26 ] 
+State for model input_reader is next time: inf
+00:12:35:000
+State for model auctioneer_model is  | Current ProductID: 64 | Current BestPrice: 71.989998 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 8
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.1 | N: 7 | Anxiety: 0.123149 | Frustration: 0.487 | Purchased: [1, 1, 1, 0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°64 : 105 ] [ Alpha N°64 : 0.26 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 7 | Purchased: [0, 0, 0, 1, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°64 : 114 ] [ Alpha N°64 : 0.26 ] 
+State for model input_reader is next time: inf
+00:12:40:000
+State for model auctioneer_model is  | Current ProductID: 64 | Current BestPrice: 86.389999 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 8
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.1 | N: 7 | Anxiety: 0.123149 | Frustration: 0.487 | Purchased: [1, 1, 1, 0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°64 : 105 ] [ Alpha N°64 : 0.26 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 7 | Purchased: [0, 0, 0, 1, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°64 : 114 ] [ Alpha N°64 : 0.26 ] 
+State for model input_reader is next time: inf
+00:12:45:000
+State for model auctioneer_model is  | Current ProductID: 64 | Current BestPrice: 86.389999 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 8
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.1 | N: 7 | Anxiety: 0.173452 | Frustration: 0.487 | Purchased: [1, 1, 1, 0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°64 : 105 ] [ Alpha N°64 : 0.26 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 7 | Purchased: [0, 0, 0, 1, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°64 : 114 ] [ Alpha N°64 : 0.26 ] 
+State for model input_reader is next time: inf
+00:12:50:000
+State for model auctioneer_model is  | Current ProductID: 64 | Current BestPrice: 103.699997 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 8
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.1 | N: 7 | Anxiety: 0.173452 | Frustration: 0.487 | Purchased: [1, 1, 1, 0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°64 : 105 ] [ Alpha N°64 : 0.26 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 7 | Purchased: [0, 0, 0, 1, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°64 : 114 ] [ Alpha N°64 : 0.26 ] 
+State for model input_reader is next time: inf
+00:12:55:000
+State for model auctioneer_model is  | Current ProductID: 64 | Current BestPrice: 103.699997 | numberRound: 3 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 8
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.1 | N: 7 | Anxiety: 0.235089 | Frustration: 0.487 | Purchased: [1, 1, 1, 0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°64 : 105 ] [ Alpha N°64 : 0.26 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 7 | Purchased: [0, 0, 0, 1, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°64 : 114 ] [ Alpha N°64 : 0.26 ] 
+State for model input_reader is next time: inf
+00:13:00:000
+State for model auctioneer_model is  | Current ProductID: 64 | Current BestPrice: 114.099998 | numberRound: 4 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 8
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.1 | N: 7 | Anxiety: 0.235089 | Frustration: 0.487 | Purchased: [1, 1, 1, 0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°64 : 105 ] [ Alpha N°64 : 0.26 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 7 | Purchased: [0, 0, 0, 1, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°64 : 114 ] [ Alpha N°64 : 0.26 ] 
+State for model input_reader is next time: inf
+00:13:05:000
+State for model auctioneer_model is  | Current ProductID: 64 | Current BestPrice: 114.099998 | numberRound: 4 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 8
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.1 | N: 7 | Anxiety: 0.235089 | Frustration: 0.487 | Purchased: [1, 1, 1, 0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°64 : 105 ] [ Alpha N°64 : 0.26 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 7 | Purchased: [0, 0, 0, 1, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°64 : 114 ] [ Alpha N°64 : 0.26 ] 
+State for model input_reader is next time: inf
+00:13:10:000
+State for model auctioneer_model is  | Current ProductID: 64 | Current BestPrice: 114.099998 | numberRound: 5 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 8
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.1 | N: 7 | Anxiety: 0.235089 | Frustration: 0.487 | Purchased: [1, 1, 1, 0, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°64 : 105 ] [ Alpha N°64 : 0.26 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 7 | Purchased: [0, 0, 0, 1, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°64 : 114 ] [ Alpha N°64 : 0.26 ] 
+State for model input_reader is next time: inf
+00:13:15:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 7.188000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 8
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.235089 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°64 : 105 ] [ Alpha N°64 : 0.26 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°64 : 114 ] [ Alpha N°64 : 0.26 ] 
+State for model input_reader is next time: inf
+00:13:20:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 7.188000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.235089 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°64 : 105 ] [ Alpha N°64 : 0.26 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°64 : 114 ] [ Alpha N°64 : 0.26 ] 
+State for model input_reader is next time: inf
+00:13:25:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 7.188000 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.0695025 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:13:30:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 9.344000 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.0695025 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:13:35:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 9.344000 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.132132 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:13:40:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 12.150000 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.132132 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:13:45:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 12.150000 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.197205 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:13:50:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 14.580000 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.197205 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:13:55:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 14.580000 | numberRound: 3 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.264136 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:14:00:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 17.500000 | numberRound: 4 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.264136 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:14:05:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 17.500000 | numberRound: 4 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.333399 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:14:10:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 21.000000 | numberRound: 5 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.333399 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:14:15:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 21.000000 | numberRound: 5 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.384367 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:14:20:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 25.200001 | numberRound: 6 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.384367 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:14:25:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 25.200001 | numberRound: 6 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.445492 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:14:30:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 30.240000 | numberRound: 7 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.445492 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:14:35:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 30.240000 | numberRound: 7 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.511052 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:14:40:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 36.290001 | numberRound: 8 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.511052 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:14:45:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 36.290001 | numberRound: 8 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.561577 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:14:50:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 43.549999 | numberRound: 9 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.561577 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:14:55:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 43.549999 | numberRound: 9 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.628243 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:15:00:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 52.259998 | numberRound: 10 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.628243 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:15:05:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 52.259998 | numberRound: 10 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.684945 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:15:10:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 62.709999 | numberRound: 11 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.684945 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:15:15:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 62.709999 | numberRound: 11 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.737709 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:15:20:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 75.250000 | numberRound: 12 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.737709 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:15:25:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 75.250000 | numberRound: 12 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.789542 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:15:30:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 90.300003 | numberRound: 13 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.789542 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:15:35:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 90.300003 | numberRound: 13 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.864141 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:15:40:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 108.400002 | numberRound: 14 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.864141 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:15:45:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 108.400002 | numberRound: 14 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.915461 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:15:50:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 119.199997 | numberRound: 15 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.915461 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:15:55:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 119.199997 | numberRound: 15 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.985524 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:16:00:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 131.100006 | numberRound: 16 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 0.985524 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:16:05:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 131.100006 | numberRound: 16 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 1 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:16:10:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 144.199997 | numberRound: 17 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 1 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:16:15:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 144.199997 | numberRound: 17 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 1 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:16:20:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 158.600006 | numberRound: 18 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 1 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:16:25:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 158.600006 | numberRound: 18 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 1 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:16:30:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 174.500000 | numberRound: 19 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 1 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:16:35:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 174.500000 | numberRound: 19 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 1 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:16:40:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 192.000000 | numberRound: 20 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 1 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:16:45:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 192.000000 | numberRound: 20 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 1 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:16:50:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 211.199997 | numberRound: 21 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 1 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:16:55:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 211.199997 | numberRound: 21 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 1 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:17:00:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 232.300003 | numberRound: 22 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 1 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:17:05:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 232.300003 | numberRound: 22 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 1 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:17:10:000
+State for model auctioneer_model is  | Current ProductID: 82 | Current BestPrice: 232.300003 | numberRound: 23 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.093 | N: 8 | Anxiety: 1 | Frustration: 0.7 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 573.463 | Utility: 0.021 | N: 8 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:17:15:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 7.548000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 9
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:17:20:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 7.548000 | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°82 : 212 ] [ Alpha N°82 : 0.67 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°82 : 366 ] [ Alpha N°82 : 0.67 ] 
+State for model input_reader is next time: inf
+00:17:25:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 7.548000 | numberRound: 0 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.0633918 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:17:30:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 9.812000 | numberRound: 1 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.0633918 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:17:35:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 9.812000 | numberRound: 1 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.119602 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:17:40:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 12.760000 | numberRound: 2 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.119602 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:17:45:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 12.760000 | numberRound: 2 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.17821 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:17:50:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 15.310000 | numberRound: 3 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.17821 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:17:55:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 15.310000 | numberRound: 3 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.239375 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:18:00:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 18.370001 | numberRound: 4 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.239375 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:18:05:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 18.370001 | numberRound: 4 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.296162 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:18:10:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 22.040001 | numberRound: 5 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.296162 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:18:15:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 22.040001 | numberRound: 5 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.355416 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:18:20:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 26.450001 | numberRound: 6 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.355416 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:18:25:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 26.450001 | numberRound: 6 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.410667 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:18:30:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 31.740000 | numberRound: 7 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.410667 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:18:35:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 31.740000 | numberRound: 7 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.481811 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:18:40:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 38.090000 | numberRound: 8 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.481811 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:18:45:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 38.090000 | numberRound: 8 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.556172 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:18:50:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 45.709999 | numberRound: 9 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.556172 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:18:55:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 45.709999 | numberRound: 9 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.608351 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:19:00:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 54.849998 | numberRound: 10 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.608351 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:19:05:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 54.849998 | numberRound: 10 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.677377 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:19:10:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 65.820000 | numberRound: 11 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.677377 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:19:15:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 65.820000 | numberRound: 11 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.733762 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:19:20:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 78.980003 | numberRound: 12 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.733762 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:19:25:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 78.980003 | numberRound: 12 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.805276 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:19:30:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 94.779999 | numberRound: 13 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.805276 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:19:35:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 94.779999 | numberRound: 13 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.864617 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:19:40:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 113.699997 | numberRound: 14 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.864617 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:19:45:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 113.699997 | numberRound: 14 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.924812 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:19:50:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 125.099998 | numberRound: 15 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.924812 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:19:55:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 125.099998 | numberRound: 15 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.999733 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:20:00:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 137.600006 | numberRound: 16 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 0.999733 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:20:05:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 137.600006 | numberRound: 16 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:20:10:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 151.399994 | numberRound: 17 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:20:15:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 151.399994 | numberRound: 17 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:20:20:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 166.500000 | numberRound: 18 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:20:25:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 166.500000 | numberRound: 18 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:20:30:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 183.199997 | numberRound: 19 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:20:35:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 183.199997 | numberRound: 19 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:20:40:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 201.500000 | numberRound: 20 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:20:45:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 201.500000 | numberRound: 20 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:20:50:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 221.699997 | numberRound: 21 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:20:55:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 221.699997 | numberRound: 21 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:21:00:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 243.899994 | numberRound: 22 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:21:05:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 243.899994 | numberRound: 22 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:21:10:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 268.299988 | numberRound: 23 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:21:15:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 268.299988 | numberRound: 23 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:21:20:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 295.100006 | numberRound: 24 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:21:25:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 295.100006 | numberRound: 24 | roundState: 0 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:21:30:000
+State for model auctioneer_model is  | Current ProductID: 85 | Current BestPrice: 295.100006 | numberRound: 25 | roundState: 1 | auctionState: 1 | stageState: 1 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.067 | N: 9 | Anxiety: 1 | Frustration: 0.894 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 341.163 | Utility: 0.056 | N: 9 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:21:35:000
+State for model auctioneer_model is  | No products available. | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 0 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: true | TotalBudget: 274.477 | Utility: 0.038 | N: 10 | Anxiety: 1 | Frustration: 1 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: true | TotalBudget: 46.0633 | Utility: 0.085 | N: 10 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf
+00:21:40:000
+State for model auctioneer_model is  | No products available. | numberRound: 0 | roundState: 0 | auctionState: 0 | stageState: 0 | SP: 10
+State for model affective_1 is  IdAgent: 1 | Wait Next Product: false | TotalBudget: 274.477 | Utility: 0.038 | N: 10 | Anxiety: 1 | Frustration: 1 | Purchased: [1, 1, 1, 0, 0, 0, 1, 0, 0, 0] | ReservePrice for Current Product: [ ID Product N°85 : 274 ] [ Alpha N°85 : 0.38 ] 
+State for model rational_2 is  IdAgent: 2 | Wait Next Product: false | TotalBudget: 46.0633 | Utility: 0.085 | N: 10 | Purchased: [0, 0, 0, 1, 0, 1, 0, 0, 1, 1] | ReservePrice for Current Product: [ ID Product N°85 : 341 ] [ Alpha N°85 : 0.38 ] 
+State for model input_reader is next time: inf

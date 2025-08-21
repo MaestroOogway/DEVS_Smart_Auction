@@ -1,0 +1,180 @@
+00:00:00:000
+State for model input_reader is next time: 00:00:00:000
+State for model round_result_reader is next time: 00:00:00:000
+State for model final_result_reader is next time: 00:00:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 0 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:00:00:000
+State for model input_reader is next time: 00:00:00:000
+State for model round_result_reader is next time: 00:00:10:000
+State for model final_result_reader is next time: 00:00:55:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 0 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:00:00:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:10:000
+State for model final_result_reader is next time: 00:00:55:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:00:01:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:10:000
+State for model final_result_reader is next time: 00:00:55:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:00:10:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:00:55:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:00:11:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:00:55:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:00:30:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:00:55:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:00:31:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:00:55:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:00:50:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:00:55:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:00:51:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:00:55:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:00:55:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:00:56:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:01:10:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:01:11:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:01:30:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:01:31:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:01:50:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:01:51:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 5000 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:01:55:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:01:56:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:02:10:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:02:11:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:02:30:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:02:31:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:02:50:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:02:51:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:02:55:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:02:56:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:03:10:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:03:11:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:03:30:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:03:31:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: 00:00:20:000
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:03:50:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: inf
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:03:51:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: inf
+State for model final_result_reader is next time: 00:01:00:000
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:03:55:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: inf
+State for model final_result_reader is next time: inf
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: true | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
+00:03:56:000
+State for model input_reader is next time: inf
+State for model round_result_reader is next time: inf
+State for model final_result_reader is next time: inf
+State for model rational_model is  IdAgent: 2 | TotalBudget: 3680 | MoneySpent: 0 | Utility: 0 | Decision: 1 | ModelActive: false | ReservePrices: ID Product N°1 : 2502.54 - ID Product N°2 : 598.545 - ID Product N°3 : 1349 - ID Product N°4 : 549.922 - 
