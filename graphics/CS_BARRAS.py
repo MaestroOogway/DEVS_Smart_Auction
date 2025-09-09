@@ -6,10 +6,10 @@ from glob import glob
 
 # ===========  A) RUTAS  ===========
 
-ruta_estados = "C:/Cadmium-Simulation-Environment/DEVS-Models/Auction System/casos_de_estudio/caso_de_estudio_2/states"
+ruta_estados = "C:/Cadmium-Simulation-Environment/DEVS-Models/Auction System/casos_de_estudio/caso_de_estudio_1/states"
 archivos = sorted(glob(os.path.join(ruta_estados, "ABP_output_state_*.csv")))
 
-output_dir = "C:/Cadmium-Simulation-Environment/DEVS-Models/Auction System/graphics/CS2"
+output_dir = "C:/Cadmium-Simulation-Environment/DEVS-Models/Auction System/graphics/CS1"
 os.makedirs(output_dir, exist_ok=True)
 
 # ===========  B) Extraer Productos Comprados ===========

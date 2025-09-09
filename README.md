@@ -1,15 +1,15 @@
 # Auction System DEVS Simulation
 
-Este repositorio contiene el modelo de sistema inteligente autónomo de compra bajo el formalismo DEVS para simular un escenario de subasta con múltiples agentes afectivos y racionales.
+This repository contains the autonomous intelligent purchasing system model under the DEVS formalism to simulate an auction scenario with multiple affective and rational agents.
 
-## Requisitos
+## Requirements
 
 * Windows, Linux o macOS
 * Cadmium Simulation Environment
 * Python 3.x
 * Dependencias de Python: `pandas`, `matplotlib`
 
-## Estructura de carpetas
+## Folder structure
 
 ```text
 C:/Cadmium-Simulation-Environment/DEVS-Models/Auction System/
@@ -21,67 +21,69 @@ C:/Cadmium-Simulation-Environment/DEVS-Models/Auction System/
 │       └─ states/             # Registros de estados de los agentes
 ```
 
-## Ejecución de la simulación
+## Simulation execution
 
-### 1. Posicionarse en la carpeta del proyecto
-
-```bash
-cd "C:/Cadmium-Simulation-Environment/DEVS-Models/Auction System"
-```
-
-### 2. Ejecutar el simulador
+### 1. Position yourself in the project folder
 
 ```bash
-./run_auction -a <número de agentes afectivos> -r <número de agentes racionales> -l <presupuesto mínimo> -h <presupuesto máximo>
+cd "C:/Cadmium-Simulation-Environment/DEVS-Models/DEVS_SMART_AUCTION"
 ```
 
-* **-a**: número de agentes afectivos en la subasta
-* **-r**: número de agentes racionales en la subasta
-* **-l**: presupuesto mínimo (cota inferior) de cada agente
-* **-h**: presupuesto máximo (cota superior) de cada agente
+### 2. Run the simulator
 
-### 3. Ejemplo práctico
+```bash
+./run_auction -a <number of affective agents> -r <number of rational agents> -l <minimum budget> -h <maximum budget>
+```
+
+* **-a**: number of affective agents in the auction
+* **-r**: number of rational agents in the auction
+* **-l**: minimum budget (lower bound) of each agent
+* **-h**: maximum budget (upper bound) of each agent
+
+### 3. Example
 
 ```bash
 ./run_auction -a 5 -r 10 -n 10 -l 100 -h 500
 ```
 
-Esto simula una subasta con 5 agentes afectivos, 10 agentes racionales, con presupuestos entre 100 y 500, y guarda los registros en `casos_de_estudio/caso_de_estudio_2/`.
+This simulates an auction with 5 affective agents, 10 rational agents, with budgets between 100 and 500, and saves the records in `casos_de_estudio/caso_de_estudio_2/`.
 
-## Visualización de resultados de simulación
 
-Tras ejecutar la simulación, encontrarás dos carpetas principales dentro de cada caso de estudio:
+942 / 5.000
+## Viewing Simulation Results
 
-* `messages/`: contiene los registros de todos los mensajes intercambiados entre los agentes.
-* `states/`: contiene los registros de los estados internos de cada agente.
+After running the simulation, you will find two main folders within each case study:
 
-## Visualización de gráficos
+* `messages/`: Contains logs of all messages exchanged between agents.
+* `states/`: Contains logs of the internal states of each agent.
 
-Puedes visualizar los resultados mediante dos scripts de Python:
+## Viewing Graphics
 
-* `CS.py`: genera gráficos de líneas y boxplots.
-* `CS_BARRAS.py`: genera gráficos de barras.
+You can view the results using two Python scripts:
 
-Para ello:
+* `CS.py`: Generates line and box plots.
+* `CS_BARRAS.py`: Generates bar charts.
 
-1. Dirígete al directorio `graphics`, ubicado en la rama principal del repositorio.
-2. Ejecuta los scripts con Python:
+To do this:
+
+1. Go to the `graphics` directory, located in the main branch of the repository.
+
+2. Run the scripts with Python:
 
 ```bash
 cd graphics
 python CS.py
 python CS_BARRAS.py
 
-## Notas
+## Notes
 
-* Si clonas el repositorio en otro sistema, basta con usar rutas relativas:
+* If you clone the repository to another system, using relative paths is fine:
 
-  ```bash
-  cd "Auction System"
-  ```
-* Asegúrate de tener instaladas las dependencias de Python:
+```bash
+cd "Auction System"
+```
+* Make sure you have the Python dependencies installed:
 
-  ```bash
-  pip install pandas matplotlib, seaborn, glob
-  ```
-
+```bash
+pip install pandas matplotlib, seaborn, glob
+```

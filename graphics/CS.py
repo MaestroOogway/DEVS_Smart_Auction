@@ -10,27 +10,26 @@ import matplotlib.patches as mpatches
 # ------------------ CONFIGURACIÓN ------------------
 output_dir = Path(
     "C:/Cadmium-Simulation-Environment/DEVS-Models/"
-    "Auction System/graphics/CS2"
+    "DEVS_Smart_Auction/graphics/CS1"
 )
 output_dir.mkdir(parents=True, exist_ok=True)
 
 # ------------------ CARGAR DATOS ------------------
 ruta_archivos = Path(
     "C:/Cadmium-Simulation-Environment/DEVS-Models/"
-    "Auction System/casos_de_estudio/"
-    "caso_de_estudio_2/states"
+    "DEVS_Smart_Auction/casos_de_estudio/"
+    "caso_de_estudio_1/states"
 )
 archivos = sorted(ruta_archivos.glob("ABP_output_state_*.csv"))
 
 # Patrones regex
-pat_reserva  = re.compile(
-    r"ReservePrice for Current Product: \[ ID Product N°\d+ : ([\d.]+) \]"
-)
+pat_reserva  = re.compile(r"ReservePrice for Current Product: \[ ID Product N°\d+ : ([\d.]+) \]")
 pat_utilidad = re.compile(r"Utility: ([\d.]+)")
 pat_SP       = re.compile(r"SP: (\d+)")
 pat_N        = re.compile(r"\bN: (\d+)\b")
 pat_anxiety  = re.compile(r"Anxiety: ([\d.]+)")
-pat_frustration  = re.compile(r"Frustration: ([\d.]+)")
+pat_frustration = re.compile(r"Frustration: ([\d.]+)")
+pat_wait     = re.compile(r"Wait Next Product: (true|false)")
 
 datos = []
 
@@ -49,11 +48,16 @@ for archivo in archivos:
         # Afectivos
         if "State for model affective_" in line:
             id_agent = int(re.search(r"affective_(\d+)", line).group(1))
+            m_wait = pat_wait.search(line)
+            if not (m_wait and m_wait.group(1) == "true"):
+                continue  # saltar si no está en true
+
             m_u = pat_utilidad.search(line)
             m_r = pat_reserva.search(line)
             m_n = pat_N.search(line)
             m_a = pat_anxiety.search(line)
             m_f = pat_frustration.search(line)
+
             if m_u and m_r and SP is not None and m_n and m_a and m_f:
                 datos.append({
                     "SP": SP,
@@ -62,16 +66,21 @@ for archivo in archivos:
                     "ID_Agente": id_agent,
                     "Reserva": float(m_r.group(1)),
                     "Utilidad": float(m_u.group(1)),
-                    "Ansiedad": float(m_a.group(1)),  # Solo afectivos
-                    "Frustracion": float(m_f.group(1)),  # Solo afectivos
+                    "Ansiedad": float(m_a.group(1)),
+                    "Frustracion": float(m_f.group(1)),
                 })
 
         # Racionales
         if "State for model rational_" in line:
             id_agent = int(re.search(r"rational_(\d+)", line).group(1))
+            m_wait = pat_wait.search(line)
+            if not (m_wait and m_wait.group(1) == "true"):
+                continue  # saltar si no está en true
+
             m_u = pat_utilidad.search(line)
             m_r = pat_reserva.search(line)
             m_n = pat_N.search(line)
+
             if m_u and m_r and SP is not None and m_n:
                 datos.append({
                     "SP": SP,
@@ -80,7 +89,8 @@ for archivo in archivos:
                     "ID_Agente": id_agent,
                     "Reserva": float(m_r.group(1)),
                     "Utilidad": float(m_u.group(1)),
-                    "Ansiedad": np.nan,            # Asignamos NaN
+                    "Ansiedad": np.nan,       # no aplica
+                    "Frustracion": np.nan,    # no aplica
                 })
 
 # Crear DataFrame
@@ -104,11 +114,10 @@ plt.clf()
 
 # 2) Utilidad vs Producto (Boxplot)
 plt.figure(figsize=(12,6))
-sns.boxplot(data=df, x="N", y="Utilidad", hue="Tipo")
+sns.boxplot(data=df, x="SP", y="Utilidad", hue="Tipo", order=order_sp)
 plt.title("Boxplot de la Utilidad por Producto Subastado")
 plt.xlabel("Producto")
 plt.ylabel("Utilidad")
-plt.xticks(sorted(df["N"].unique()))
 plt.legend(title="Agente")
 plt.grid(True, axis='both', which='major', linestyle='--', alpha=0.7)
 plt.tight_layout()
@@ -256,7 +265,7 @@ plt.grid(True)
 plt.legend(title="Agente")  # Cambiado
 plt.tight_layout()
 plt.savefig(output_dir / "lineas_frustracion.png")
-plt.clf()
+plt.clf()  
 
 # --- TABLA DE RESUMEN POR TIPO DE AGENTE ---
 cols_to_summarize = ['Reserva', 'Utilidad', 'Ansiedad', 'Frustracion']

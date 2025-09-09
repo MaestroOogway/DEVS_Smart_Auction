@@ -10,7 +10,7 @@
 /************* Output stream ************************/
 /***************************************************/
 
-ostream& operator<<(ostream& os, const Message_initialIP_t& msg) {
+ostream& operator<<(ostream& os, const Message_initialPI_t& msg) {
   os << msg.productID << " "
      << msg.name << " "
      << msg.category << " "
@@ -26,7 +26,7 @@ ostream& operator<<(ostream& os, const Message_initialIP_t& msg) {
 /************* Input stream ************************/
 /***************************************************/
 
-istream& operator>> (istream& is, Message_initialIP_t& msg) {
+istream& operator>> (istream& is, Message_initialPI_t& msg) {
   is >> msg.productID;
   is >> msg.name;
   is >> msg.category;
@@ -45,7 +45,7 @@ istream& operator>> (istream& is, Message_initialIP_t& msg) {
 /***************************************************/
 
 
-ostream& operator<<(ostream& os, const Message_bidOffer_t&msg){
+ostream& operator<<(ostream& os, const Message_bid_t&msg){
   os << " ClientID: " << msg.clientID 
      << " ProductID: " << msg.productID 
      << " Price Proposal: " << msg.priceProposal
@@ -59,7 +59,7 @@ ostream& operator<<(ostream& os, const Message_bidOffer_t&msg){
 /***************************************************/
 
 
-istream& operator>> (istream& is, Message_bidOffer_t&msg){
+istream& operator>> (istream& is, Message_bid_t&msg){
   is >> msg.clientID;
   is >> msg.productID;
   is >> msg.priceProposal; 
@@ -94,7 +94,7 @@ istream& operator>>(istream& is, Message_roundResult_t& msg) {
 /************* Output stream ************************/
 /***************************************************/
 
-ostream& operator<<(ostream& os, const Message_finalResults_t& msg) {
+ostream& operator<<(ostream& os, const Message_finalResult_t& msg) {
   os << " ProductID: " << msg.productID
      << " WinnerID: " << msg.winnerID 
      << " Best Price: " << msg.bestPrice
@@ -107,7 +107,7 @@ ostream& operator<<(ostream& os, const Message_finalResults_t& msg) {
 /************* Input stream ************************/
 /***************************************************/
 
-istream& operator>>(istream& is, Message_finalResults_t& msg) {
+istream& operator>>(istream& is, Message_finalResult_t& msg) {
   is >> msg.productID;
   is >> msg.winnerID;
   is >> msg.bestPrice;

@@ -3,227 +3,259 @@
 
 #include <cadmium/modeling/ports.hpp>
 #include <cadmium/modeling/message_bag.hpp>
-#include "functions.hpp" // Incluir funciones compartidas
+#include "functions.hpp" // Shared utility functions
+#include "../data_structures/message.hpp"
+#include "client.hpp"
 #include <limits>
 #include <assert.h>
 #include <string>
 #include <random>
 #include <unordered_map>
-#include <iomanip> // necesario para std::fixed y std::setprecision
-#include "../data_structures/message.hpp"
 
-using namespace cadmium; using namespace std;
+using namespace cadmium;
+using namespace std;
 
-std::set<int> subastadosA; //Memoria del cliente afectivo
+// Random generators for affective updates
+inline static std::random_device rd;
+inline static std::mt19937 gen(rd());
+inline static std::uniform_real_distribution<float> randInc(1.0f, 1.2f);
+inline static std::uniform_real_distribution<float> randDec(0.3f, 0.5f);
 
-void updateUtilityA(Utility& utility, int subastadoID, vector<Alphas>& alphas, const vector<int>& productIDs, int win, Emotion& ansiedad, Emotion& frustracion) {
-    vector<int> remainingProductIDs;
-    vector<float> remainingAlphas;
-    // Filtrar productos no subastados aún
-    for (int id : productIDs) {
-        if (subastadosA.find(id) == subastadosA.end()) {
-            remainingProductIDs.push_back(id);
-        }
-    }
-    // Obtener los alphas originales de productos restantes
-    for (int id : remainingProductIDs) {
-        for (const auto& alpha : alphas) {
-            if (alpha.id == id) {
-                remainingAlphas.push_back(alpha.alpha);
-                break;
-            }
-        }
-    }
-    // Buscar el alpha del producto que se está subastando
-    auto it = find_if(alphas.begin(), alphas.end(), [subastadoID](const Alphas& a) {
-        return a.id == subastadoID;
-    });
-
-    if (it != alphas.end()) {
-        float alphaOriginal = it->alpha;
-        float alphaAdjusted = alphaOriginal * (1.0f + ansiedad.scaled + frustracion.scaled);
-        float resultado;
-        float pesoA = 0.4f;
-        float pesoF = 0.4f;
-        float penalizacion = pesoA * ansiedad.scaled + pesoF * frustracion.scaled;
-        if (win == 1) {
-        resultado = log(pow(1.0f + 1.0f, alphaAdjusted));  // log((1 + 1)^alpha)
-        } else {
-        resultado = log(pow(1.0f + 0.0f, alphaAdjusted)) - penalizacion; //Equivalente a: resultado = 0 - penalizacion;
-        }
-        utility.real = max(0.0f, utility.real + resultado);
-    }
-}
-
-void updateReservePA(vector<ReservePrice>& reservePrices, const vector<Alphas>& alphas, const vector<int>& productIDs, float totalBudget, int subastadoID, Emotion& ansiedad, Emotion& frustracion) {
-    vector<int> remainingProductIDs;  // Calcular la nueva suma total de alphas (ajustando solo el del producto subastado)
-    unordered_map<int, float> alphaAdjustedMap;
-    float totalAlpha = 0.0f;
-    for (int id : productIDs) {
-        if (subastadosA.find(id) == subastadosA.end()) {   // Filtrar productos restantes (excluyendo TODOS los productos ya subastados)
-            remainingProductIDs.push_back(id);
-        }
-    }
-
-    for (int id : remainingProductIDs) {
-        auto it = find_if(alphas.begin(), alphas.end(), [id](const Alphas& a) {
-            return a.id == id;
-        });
-
-        if (it != alphas.end()) {
-            float adjustedAlpha = (id == subastadoID) ?
-                it->alpha * (1.0 + ansiedad.scaled + frustracion.scaled) :
-                it->alpha;
-
-            alphaAdjustedMap[id] = adjustedAlpha;
-            totalAlpha += adjustedAlpha;
-        }
-    }
-    // Actualizar precios de reserva
-    for (auto& rp : reservePrices) {
-        if (subastadosA.find(rp.id) != subastadosA.end()) {
-            rp.price = 0.0f;
-        } else {
-            rp.price = roundToSignificantFigures((alphaAdjustedMap[rp.id] / totalAlpha) * totalBudget,3);
-        }
-    }
-}
-// Port definition
-struct Affective_defs {
-    struct in_initialIP : public in_port<Message_initialIP_t> {};
-    struct in_roundResult : public in_port<Message_roundResult_t> {};
-    struct in_finalResult : public in_port<Message_finalResults_t> {};
-    struct out_bidOffer : public out_port<Message_bidOffer_t> {};
-};
-
+// Affective agent class inheriting from Client
 template <typename TIME>
-class Affective {
+class Affective : public Client<TIME>
+{
 public:
-    using input_ports = tuple<typename Affective_defs::in_initialIP, typename Affective_defs::in_roundResult, typename Affective_defs::in_finalResult>;
-    using output_ports = tuple<typename Affective_defs::out_bidOffer>;
-    struct state_type {
-        int idAgent, currentProductID;
-        float totalBudget, moneySpent, currentBestPrice;
-        bool modelActive, decision, waitingNextProduct;
-        Emotion anxiety, frustration;
-        Utility utility;
-        vector<Alphas> alphas;
-        vector<ReservePrice> reservePrices;
-        vector<int> purschasedProducts;
-    };
-    state_type state;
+    using input_ports = typename Client<TIME>::input_ports;
+    using output_ports = typename Client<TIME>::output_ports;
+
+    // Update utility based on affective state (anxiety and frustration)
+    void updateUtilityAffective(Utility &utility, int subastadoID, vector<Alphas> &alphas, const vector<int> &productIDs, int win, Emotion &anxiety, Emotion &frustration)
+    {
+        vector<int> remainingProductIDs;
+        vector<float> remainingAlphas;
+
+        // Filter products that have not yet been auctioned
+        for (int id : productIDs)
+        {
+            if (this->memory.find(id) == this->memory.end())
+            {
+                remainingProductIDs.push_back(id);
+            }
+        }
+
+        // Get original alphas for remaining products
+        for (int id : remainingProductIDs)
+        {
+            for (const auto &alpha : alphas)
+            {
+                if (alpha.id == id)
+                {
+                    remainingAlphas.push_back(alpha.alpha);
+                    break;
+                }
+            }
+        }
+
+        // Find alpha of the currently auctioned product
+        auto it = find_if(alphas.begin(), alphas.end(), [subastadoID](const Alphas &a) { return a.id == subastadoID; });
+
+        if (it != alphas.end())
+        {
+            float alphaOriginal = it->alpha;
+            float alphaAdjusted = alphaOriginal * (1.0f + anxiety.scaled + frustration.scaled);
+            float resultado;
+            float weightA = 0.4f;
+            float weightF = 0.4f;
+            float penalty = weightA * anxiety.scaled + weightF * frustration.scaled;
+
+            if (win == 1)
+            {
+                resultado = log(pow(2.0f, alphaAdjusted)); // log((1 + 1)^alphaAdjusted)
+            }
+            else
+            {
+                resultado = log(1.0f) - penalty; // No win minus penalty
+            }
+
+            utility.real = max(0.0f, utility.real + resultado);
+        }
+    }
+
+    // Update reserve prices considering affective states
+    void updateReservePriceAffective(vector<ReservePrice> &reservePrices, const vector<Alphas> &alphas, const vector<int> &productIDs, float totalBudget, int subastadoID, Emotion &anxiety, Emotion &frustration)
+    {
+        vector<int> remainingProductIDs;
+        unordered_map<int, float> alphaAdjustedMap;
+        float totalAlpha = 0.0f;
+
+        for (int id : productIDs)
+        {
+            if (this->memory.find(id) == this->memory.end())
+            {
+                remainingProductIDs.push_back(id);
+            }
+        }
+
+        for (int id : remainingProductIDs)
+        {
+            auto it = find_if(alphas.begin(), alphas.end(), [id](const Alphas &a) { return a.id == id; });
+            if (it != alphas.end())
+            {
+                float adjustedAlpha = (id == subastadoID) ? it->alpha * (1.0 + anxiety.scaled + frustration.scaled) : it->alpha;
+                alphaAdjustedMap[id] = adjustedAlpha;
+                totalAlpha += adjustedAlpha;
+            }
+        }
+
+        // Update reserve prices for remaining products
+        for (auto &rp : reservePrices)
+        {
+            if (this->memory.find(rp.id) != this->memory.end())
+            {
+                rp.price = 0.0f; // Already auctioned
+            }
+            else
+            {
+                rp.price = roundTo((alphaAdjustedMap[rp.id] / totalAlpha) * totalBudget, 3);
+            }
+        }
+    }
+
+    // Update frustration based on auction result
+    void updateFrustration(float winner, int clientID, Emotion &frustration)
+    {
+        const float MAX_F = 10.0f;
+
+        if (winner == clientID)
+        {
+            float dec = randDec(gen);
+            frustration.real = max(0.0f, (frustration.real - dec * 1.5f));
+        }
+        else
+        {
+            float inc = randInc(gen);
+            frustration.real = min(MAX_F, (frustration.real + inc * 1.5f));
+        }
+
+        frustration.scaled = roundTo(normalize(frustration.real, 0, MAX_F), 3);
+    }
+
+    void resetAnxiety(Emotion &anxiety)
+    {
+        anxiety.real = 0;
+        anxiety.scaled = 0;
+    }
+
+    void updateAnxiety(Emotion &anxiety)
+    {
+        const float MAX_A = 10.0f;
+        uniform_real_distribution<float> dis(1.0f, 1.2f);
+        float factor = dis(gen);
+        anxiety.real = min(MAX_A, anxiety.real + factor);
+        anxiety.scaled = normalize(anxiety.real, 0, MAX_A);
+    }
+
+    // Override reserve price update
+    void updateReservePrice(vector<ReservePrice> &reservePrices,
+                            vector<Alphas> &alphas,
+                            const std::vector<int> &productIDs,
+                            float totalBudget,
+                            int subastadoID) override
+    {
+        updateReservePriceAffective(reservePrices, alphas, productIDs, totalBudget, subastadoID,
+                                    this->state.anxiety, this->state.frustration);
+    }
+
+    // Override utility update
+    void updateUtility(Utility &utility,
+                       int subastadoID,
+                       vector<Alphas> &alphas,
+                       const vector<int> &productIDs,
+                       int win) override
+    {
+        updateUtilityAffective(utility, subastadoID, alphas, productIDs, win,
+                               this->state.anxiety, this->state.frustration);
+    }
+
+    // Post-decision update: increase anxiety if a decision was made
+    void postDecisionUpdate() override
+    {
+        if (this->state.decision)
+        {
+            updateAnxiety(this->state.anxiety);
+        }
+    }
+
+    void processIPI(const Message_initialPI_t &p) override
+    {
+        updateReservePrice(
+            this->state.reservePrices,
+            this->state.alphas,
+            getRandomProducts(),
+            this->state.totalBudget,
+            this->state.currentProductID);
+        this->state.decision = this->getDecision(this->state.currentBestPrice, this->state.reservePrices, this->state.currentProductID);
+        resetAnxiety(this->state.anxiety);
+    }
+
+    void processRR(const Message_roundResult_t &r) override
+    {
+        this->state.decision = this->getDecision(this->state.currentBestPrice,
+                                                 this->state.reservePrices, this->state.currentProductID);
+    }
+
+    void processFR(const Message_finalResult_t &f) override
+    {
+        if (f.winnerID == this->state.agentID)
+        {
+            this->state.totalBudget = this->updateTotalBudget(f.bestPrice, this->state.totalBudget);
+            this->state.moneySpent = this->updateMoneySpent(f.bestPrice, this->state.moneySpent);
+            this->state.purchasedProducts.push_back(1);
+        }
+        else
+        {
+            this->state.purchasedProducts.push_back(0);
+        }
+
+        // Update utility
+        updateUtility(
+            this->state.utility,
+            this->state.currentProductID,
+            this->state.alphas,
+            getRandomProducts(),
+            (f.winnerID == this->state.agentID));
+
+        this->state.utility.scaled = max(
+            0.0f,
+            roundTo(
+                normalize(
+                    this->state.utility.real,
+                    this->initialUtility(),
+                    this->maxUtility(this->state.alphas, getRandomProducts())),
+                2));
+
+        // Update frustration based on outcome
+        updateFrustration(f.winnerID, this->state.agentID, this->state.frustration);
+
+        this->state.waitingNextProduct = this->waitingNextProduct();
+        this->state.decision = false;
+    }
+
+public:
     Affective() = default;
-    Affective(int id, float budget) noexcept{
-        state.idAgent = id;
-        state.totalBudget = budget;
-        state.moneySpent = 0;
-        state.anxiety.real = state.anxiety.scaled = 0;
-        state.frustration.real = state.frustration.scaled = 0;
-        state.modelActive = false;
-        state.decision = false;
-        state.waitingNextProduct = false;
-        state.purschasedProducts.clear();
-        state.alphas = generateRandomAlphas(); // Inicialización del vector alpha en el constructor
-        state.utility.real = generateUtility(state.alphas, getRandomProducts());
-        state.utility.scaled = normalize(state.utility.real, 1.0f, maxUtility(state.alphas, getRandomProducts()));
-        state.reservePrices = generateReservePrices(state.alphas, getRandomProducts(), state.totalBudget);
-    }
-    // funcion de transición interna
-    void internal_transition(){
-        if (state.waitingNextProduct){
-            subastadosA.insert(state.currentProductID);
-            state.waitingNextProduct = false;
-        }
-        state.modelActive = false;
-    }
-    // función de transición externa
-    void external_transition(TIME e, typename make_message_bags<input_ports>::type mbs){
-        state.modelActive = true;
-        if (!get_messages<typename Affective_defs::in_initialIP>(mbs).empty()){
-            auto productInfo = get_messages<typename Affective_defs::in_initialIP>(mbs)[0];
-            state.currentProductID = productInfo.productID;
-            state.currentBestPrice = productInfo.initialPrice;
-            updateReservePA(state.reservePrices, state.alphas, getRandomProducts(), state.totalBudget, state.currentProductID, state.anxiety, state.frustration);
-            state.decision = getDecision(state.currentBestPrice, state.reservePrices, state.currentProductID);
-            resetAnxiety(state.anxiety);
-        }
-        else if (!get_messages<typename Affective_defs::in_roundResult>(mbs).empty()){
-            auto roundResult = get_messages<typename Affective_defs::in_roundResult>(mbs)[0];
-            state.currentBestPrice = roundResult.bestPrice;
-            state.decision = getDecision(state.currentBestPrice, state.reservePrices, state.currentProductID);
-        }
-        else if (!get_messages<typename Affective_defs::in_finalResult>(mbs).empty()){
-            auto finalResult = get_messages<typename Affective_defs::in_finalResult>(mbs)[0];
-            if (finalResult.winnerID == state.idAgent){
-                state.totalBudget = updateTotalBudget(finalResult.bestPrice, state.totalBudget);
-                state.moneySpent = updateMoneySpent(finalResult.bestPrice, state.moneySpent);
-                state.purschasedProducts.push_back(1);
-            }
-            else{
-                state.purschasedProducts.push_back(0);
-            }
-            updateUtilityA(state.utility, state.currentProductID, state.alphas, getRandomProducts(), (finalResult.winnerID == state.idAgent), state.anxiety, state.frustration);
-            state.utility.scaled = roundToSignificantFigures(min(1.0f, max(0.00f, normalize(state.utility.real, 1.0f, maxUtility(state.alphas, getRandomProducts() )))), 2);
-            updateFrustration(finalResult.winnerID, state.idAgent, state.frustration);
-            state.waitingNextProduct = waitingNextProduct();
-            state.decision = false;
-        }
-        if (state.decision){
-            updateAnxiety(state.anxiety);
-        }
-    }
-    // funcion de transiscion de confluencia, ejecuta la interna y luego la externa.
-    void confluence_transition(TIME e, typename make_message_bags<input_ports>::type mbs){
-        internal_transition();
-        external_transition(TIME(), move(mbs));
-    }
-    // funcion de salida
-    typename make_message_bags<output_ports>::type output() const{
-        typename make_message_bags<output_ports>::type bags;
-        vector<Message_bidOffer_t> bag_port_out;
-        Message_bidOffer_t msg;
-        msg.clientID = state.idAgent;
-        msg.productID = state.waitingNextProduct ? 0 : state.currentProductID;
-        msg.priceProposal = state.decision ? state.currentBestPrice : 0;
-        msg.decision = state.waitingNextProduct ? 1 : state.decision;
-        bag_port_out.push_back(msg);
-        get_messages<typename Affective_defs::out_bidOffer>(bags) = bag_port_out;
-        return bags;
+
+    Affective(int id, float budget) noexcept
+        : Client<TIME>(id, budget) // Initialize parent state
+    {
     }
 
-    TIME time_advance() const {
-        return state.modelActive ? TIME("00:00:05:000") : numeric_limits<TIME>::infinity();
-    }
-
-    friend ostringstream &operator<<(ostringstream &os, const typename Affective<TIME>::state_type &i) {
-        os << " IdAgent: " << i.idAgent
-        << " | Wait Next Product: " << (i.waitingNextProduct ? "true" : "false")
-        << " | TotalBudget: " << i.totalBudget
-        << " | Utility: " << i.utility.scaled
-        << " | N: " << i.purschasedProducts.size()
-        << " | Anxiety: " << i.anxiety.scaled
-        << " | Frustration: " << i.frustration.scaled
-        << " | Purchased: [";
-        for (size_t idx = 0; idx < i.purschasedProducts.size(); ++idx) {
-            os << i.purschasedProducts[idx];
-            if (idx != i.purschasedProducts.size() - 1)
-                os << ", ";
-            }
-        os << "]";
-        os << " | ReservePrice for Current Product: ";
-        for (const auto &reserve : i.reservePrices) { // Buscar el precio de reserva del producto actual
-            if (reserve.id == i.currentProductID) {  // Si es el producto actual
-                os << "[ ID Product N°" << reserve.id << " : " << reserve.price << " ] ";
-                break; // Rompemos el bucle para solo mostrar uno
-            }
-        }
-        for (const auto &alpha : i.alphas){
-            if (alpha.id == i.currentProductID){
-                os << "[ Alpha N°" << alpha.id << " : " << alpha.alpha << " ] ";
-                break;
-            }
-        }
-        return os;
-    }
+    // Inherit parent transition functions
+    using Client<TIME>::internal_transition;
+    using Client<TIME>::external_transition;
+    using Client<TIME>::confluence_transition;
+    using Client<TIME>::output;
+    using Client<TIME>::time_advance;
 };
+
 #endif
