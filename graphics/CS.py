@@ -1,285 +1,215 @@
-import os, re
+import os, re, sys
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
-from glob import glob
 from pathlib import Path
-import matplotlib.patches as mpatches
 
-# ------------------ CONFIGURACIÓN ------------------
-output_dir = Path(
-    "C:/Cadmium-Simulation-Environment/DEVS-Models/"
-    "DEVS_Smart_Auction/graphics/CS1"
-)
+# Check arguments
+if len(sys.argv) != 3:
+    print("Usage: python CS.py <data_path> <output_graphics_path>")
+    sys.exit(1)
+
+# Paths
+data_path = Path(sys.argv[1]) / "states"
+output_dir = Path(sys.argv[2])
 output_dir.mkdir(parents=True, exist_ok=True)
 
-# ------------------ CARGAR DATOS ------------------
-ruta_archivos = Path(
-    "C:/Cadmium-Simulation-Environment/DEVS-Models/"
-    "DEVS_Smart_Auction/casos_de_estudio/"
-    "caso_de_estudio_1/states"
-)
-archivos = sorted(ruta_archivos.glob("ABP_output_state_*.csv"))
+# Load files
+files = sorted(data_path.glob("ABP_output_state_*.csv"))
 
-# Patrones regex
-pat_reserva  = re.compile(r"ReservePrice for Current Product: \[ ID Product N°\d+ : ([\d.]+) \]")
-pat_utilidad = re.compile(r"Utility: ([\d.]+)")
+# Regex patterns
+pat_reserve  = re.compile(r"ReservePrice for Current Product: \[ ID Product N°\d+ : ([\d.]+) \]")
+pat_utility = re.compile(r"Utility: ([\d.]+)")
 pat_SP       = re.compile(r"SP: (\d+)")
 pat_N        = re.compile(r"\bN: (\d+)\b")
 pat_anxiety  = re.compile(r"Anxiety: ([\d.]+)")
 pat_frustration = re.compile(r"Frustration: ([\d.]+)")
 pat_wait     = re.compile(r"Wait Next Product: (true|false)")
 
-datos = []
+data = []
 
-for archivo in archivos:
-    with open(archivo, "r", encoding="utf-8") as f:
+# Parse simulation logs
+for file in files:
+    with open(file, "r", encoding="utf-8") as f:
         lines = [line.strip() for line in f if line.strip()]
 
     SP = None
     for line in lines:
-        # Extraer SP del auctioneer
         if "State for model auctioneer_model" in line:
             m_sp = pat_SP.search(line)
             if m_sp:
                 SP = int(m_sp.group(1))
 
-        # Afectivos
         if "State for model affective_" in line:
-            id_agent = int(re.search(r"affective_(\d+)", line).group(1))
+            agent_id = int(re.search(r"affective_(\d+)", line).group(1))
             m_wait = pat_wait.search(line)
             if not (m_wait and m_wait.group(1) == "true"):
-                continue  # saltar si no está en true
+                continue
 
-            m_u = pat_utilidad.search(line)
-            m_r = pat_reserva.search(line)
+            m_u = pat_utility.search(line)
+            m_r = pat_reserve.search(line)
             m_n = pat_N.search(line)
             m_a = pat_anxiety.search(line)
             m_f = pat_frustration.search(line)
 
             if m_u and m_r and SP is not None and m_n and m_a and m_f:
-                datos.append({
+                data.append({
                     "SP": SP,
                     "N": int(m_n.group(1)),
-                    "Tipo": "Afectivo",
-                    "ID_Agente": id_agent,
-                    "Reserva": float(m_r.group(1)),
-                    "Utilidad": float(m_u.group(1)),
-                    "Ansiedad": float(m_a.group(1)),
-                    "Frustracion": float(m_f.group(1)),
+                    "Type": "Affective",
+                    "Agent_ID": agent_id,
+                    "Reserve": float(m_r.group(1)),
+                    "Utility": float(m_u.group(1)),
+                    "Anxiety": float(m_a.group(1)),
+                    "Frustration": float(m_f.group(1)),
                 })
 
-        # Racionales
         if "State for model rational_" in line:
-            id_agent = int(re.search(r"rational_(\d+)", line).group(1))
+            agent_id = int(re.search(r"rational_(\d+)", line).group(1))
             m_wait = pat_wait.search(line)
             if not (m_wait and m_wait.group(1) == "true"):
-                continue  # saltar si no está en true
+                continue
 
-            m_u = pat_utilidad.search(line)
-            m_r = pat_reserva.search(line)
+            m_u = pat_utility.search(line)
+            m_r = pat_reserve.search(line)
             m_n = pat_N.search(line)
 
             if m_u and m_r and SP is not None and m_n:
-                datos.append({
+                data.append({
                     "SP": SP,
                     "N": int(m_n.group(1)),
-                    "Tipo": "Racional",
-                    "ID_Agente": id_agent,
-                    "Reserva": float(m_r.group(1)),
-                    "Utilidad": float(m_u.group(1)),
-                    "Ansiedad": np.nan,       # no aplica
-                    "Frustracion": np.nan,    # no aplica
+                    "Type": "Rational",
+                    "Agent_ID": agent_id,
+                    "Reserve": float(m_r.group(1)),
+                    "Utility": float(m_u.group(1)),
+                    "Anxiety": np.nan,
+                    "Frustration": np.nan,
                 })
 
-# Crear DataFrame
-df = pd.DataFrame(datos)
-df.to_csv(output_dir / "dataset_final.csv", index=False)
+# Create dataframe
+df = pd.DataFrame(data)
+dataset_path = output_dir / "dataset_final.csv"
+df.to_csv(dataset_path, index=False)
+print(f"Dataset saved: {dataset_path}")
 
 sns.set(style="whitegrid")
-
-# 1) Precio de Reserva vs Producto (Boxplot)
 order_sp = sorted(df["SP"].unique())
+
+# BOX PLOTS
+
+# Reserve price boxplot
 plt.figure(figsize=(12,6))
-sns.boxplot(data=df, x="SP", y="Reserva", hue="Tipo", order=order_sp)
-plt.title("Boxplot del Precio de Reserva por Producto Subastado")
-plt.xlabel("Producto")
-plt.ylabel("Precio de Reserva")
-plt.legend(title="Agente")
-plt.grid(True, axis='both', which='major', linestyle='--', alpha=0.7)
+sns.boxplot(data=df, x="SP", y="Reserve", hue="Type", order=order_sp)
+plt.title("Reserve Price Distribution per Auctioned Product")
+plt.xlabel("Product n°")
+plt.ylabel("Reserve Price")
+plt.legend(title="Agent Type")
 plt.tight_layout()
-plt.savefig(output_dir / "boxplot_precio_reserva.png")
+file_path = output_dir / "boxplot_reserve_price.png"
+plt.savefig(file_path)
 plt.clf()
+print(f"Graph saved: {file_path}")
 
-# 2) Utilidad vs Producto (Boxplot)
+# Utility boxplot
 plt.figure(figsize=(12,6))
-sns.boxplot(data=df, x="SP", y="Utilidad", hue="Tipo", order=order_sp)
-plt.title("Boxplot de la Utilidad por Producto Subastado")
-plt.xlabel("Producto")
-plt.ylabel("Utilidad")
-plt.legend(title="Agente")
-plt.grid(True, axis='both', which='major', linestyle='--', alpha=0.7)
+sns.boxplot(data=df, x="SP", y="Utility", hue="Type", order=order_sp)
+plt.title("Utility Distribution per Auctioned Product")
+plt.xlabel("Product n°")
+plt.ylabel("Utility")
+plt.legend(title="Agent Type")
 plt.tight_layout()
-plt.savefig(output_dir / "boxplot_utilidad.png")
+file_path = output_dir / "boxplot_utility.png"
+plt.savefig(file_path)
 plt.clf()
+print(f"Graph saved: {file_path}")
 
-# 5) Ansiedad vs Producto (Boxplot) — sólo Afectivo
-df_afectivo = df[df["Tipo"]=="Afectivo"]
-order_sp_afectivo = sorted(df_afectivo["SP"].unique())
-
+# Anxiety boxplot
+df_aff = df[df["Type"]=="Affective"]
 plt.figure(figsize=(12,6))
-sns.boxplot(data=df_afectivo, x="SP", y="Ansiedad", order=order_sp_afectivo)
-plt.title("Boxplot de la Ansiedad por Producto Subastado")
-plt.xlabel("Producto")
-plt.ylabel("Ansiedad")
-patch = mpatches.Patch(color=sns.color_palette()[0], label='Afectivo')
-plt.legend(handles=[patch], title="Agente", loc='upper left')
-plt.grid(True, axis='both', which='major', linestyle='--', alpha=0.7)
+sns.boxplot(data=df_aff, x="SP", y="Anxiety", order=sorted(df_aff["SP"].unique()))
+plt.title("Anxiety Distribution per Auctioned Product")
+plt.xlabel("Product n°")
+plt.ylabel("Anxiety Level")
 plt.tight_layout()
-plt.savefig(output_dir / "boxplot_ansiedad.png")
+file_path = output_dir / "boxplot_anxiety.png"
+plt.savefig(file_path)
 plt.clf()
+print(f"Graph saved: {file_path}")
 
-# 7) Frustración vs Producto (Boxplot) — sólo Afectivo y sin outliers en SP=1
-df_afectivo = df[df["Tipo"] == "Afectivo"].copy()
-order_sp_afectivo = sorted(df_afectivo["SP"].unique())
-
-# Quitar outliers solo en producto 1
-prod_1 = df_afectivo[df_afectivo["SP"] == 1]
-Q1 = prod_1["Frustracion"].quantile(0.25)
-Q3 = prod_1["Frustracion"].quantile(0.75)
-IQR = Q3 - Q1
-lower_bound = Q1 - 1.5 * IQR
-upper_bound = Q3 + 1.5 * IQR
-prod_1_sin_outliers = prod_1[
-    (prod_1["Frustracion"] >= lower_bound) & (prod_1["Frustracion"] <= upper_bound)
-]
-otros_productos = df_afectivo[df_afectivo["SP"] != 1]
-df_afectivo_filtrado = pd.concat([prod_1_sin_outliers, otros_productos])
-
+# Frustration boxplot
 plt.figure(figsize=(12,6))
-sns.boxplot(data=df_afectivo_filtrado, x="SP", y="Frustracion", order=order_sp_afectivo)
-plt.title("Boxplot de la Frustración por Producto Subastado")
-plt.xlabel("Producto")
-plt.ylabel("Frustración")
-patch = mpatches.Patch(color=sns.color_palette()[0], label='Afectivo')
-plt.legend(handles=[patch], title="Agente", loc='upper left')
-plt.grid(True, axis='both', which='major', linestyle='--', alpha=0.7)
+sns.boxplot(data=df_aff, x="SP", y="Frustration", order=sorted(df_aff["SP"].unique()))
+plt.title("Frustration Distribution per Auctioned Product")
+plt.xlabel("Product n°")
+plt.ylabel("Frustration Level")
 plt.tight_layout()
-plt.savefig(output_dir / "boxplot_frustracion.png")
+file_path = output_dir / "boxplot_frustration.png"
+plt.savefig(file_path)
 plt.clf()
+print(f"Graph saved: {file_path}")
 
-# 3) Precio de Reserva vs Producto (Media ± Desviación)
-df_res = df.groupby(["SP","Tipo"])["Reserva"].agg(["mean","std"]).reset_index()
-plt.figure(figsize=(12,6))
-for t in df_res["Tipo"].unique():
-    sub = df_res[df_res["Tipo"]==t]
-    plt.plot(sub["SP"], sub["mean"], marker='o', label=f"{t} Media")
-    plt.fill_between(
-        sub["SP"],
-        sub["mean"] - sub["std"],
-        sub["mean"] + sub["std"],
-        alpha=0.3
-    )
-plt.title("Media y Desviación Estándar del Precio de Reserva por Producto Subastado")
-plt.xlabel("Producto")
-plt.ylabel("Precio de Reserva")
-plt.xticks(sorted(df["SP"].unique()))
-plt.legend(title="Agente")  # Cambiado
-plt.grid(True)
-plt.tight_layout()
-plt.savefig(output_dir / "lineas_precio_reserva.png")
-plt.clf()
+# LINE PLOTS WITH STD
 
-# 4) Utilidad vs Producto (Media ± Desviación)
-df_util = df.groupby(["N","Tipo"])["Utilidad"].agg(["mean","std"]).reset_index()
-plt.figure(figsize=(12,6))
-for t in df_util["Tipo"].unique():
-    sub = df_util[df_util["Tipo"]==t]
-    plt.plot(sub["N"], sub["mean"], marker='o', label=f"{t} Media")
-    plt.fill_between(
-        sub["N"],
-        sub["mean"] - sub["std"],
-        sub["mean"] + sub["std"],
-        alpha=0.3
-    )
-plt.title("Media y Desviación Estándar de la Utilidad por Producto Subastado")
-plt.xlabel("Producto")
-plt.ylabel("Utilidad")
-plt.xticks(sorted(df["N"].unique()))
-plt.legend(title="Agente")  # Cambiado
-plt.grid(True)
-plt.tight_layout()
-plt.savefig(output_dir / "lineas_utilidad.png")
-plt.clf()
+def plot_mean_std(df_grouped, title, ylabel, filename):
+    plt.figure(figsize=(12,6))
+    for t in df_grouped["Type"].unique():
+        sub = df_grouped[df_grouped["Type"]==t].sort_values("SP")
+        plt.plot(sub["SP"], sub["mean"], marker='o', label=f"{t} Mean")
+        plt.fill_between(sub["SP"], sub["mean"]-sub["std"], sub["mean"]+sub["std"], alpha=0.25)
+    plt.title(title)
+    plt.xlabel("Product n°")
+    plt.ylabel(ylabel)
+    plt.legend(title="Agent Type")
+    plt.xticks(sorted(df["SP"].unique()))
+    plt.tight_layout()
+    file_path = output_dir / filename
+    plt.savefig(file_path)
+    plt.clf()
+    print(f"Graph saved: {file_path}")
 
-# 6) Ansiedad por Producto (Media ± Desviación) — sólo afectivos
-df_anx = (
-    df[df["Tipo"]=="Afectivo"]
-    .groupby("SP")["Ansiedad"]
-    .agg(["mean","std"])
-    .reset_index()
-)
-plt.figure(figsize=(12,6))
-plt.plot(df_anx["SP"], df_anx["mean"], marker='o', label="Afectivo Media")
-plt.fill_between(
-    df_anx["SP"],
-    df_anx["mean"] - df_anx["std"],
-    df_anx["mean"] + df_anx["std"],
-    alpha=0.3
-)
-plt.title("Media y Desviación Estándar de la Ansiedad por Producto Subastado")
-plt.xlabel("Producto")
-plt.ylabel("Ansiedad")
-plt.xticks(sorted(df_anx["SP"]))
-plt.grid(True)
+# Reserve line
+df_res = df.groupby(["SP","Type"])["Reserve"].agg(["mean","std"]).reset_index()
+plot_mean_std(df_res,
+              "Mean Reserve Price ± Standard Deviation per Product",
+              "Reserve Price",
+              "line_mean_reserve_std.png")
 
-patch = mpatches.Patch(color=sns.color_palette()[0], label='Afectivo Media')
-plt.legend(handles=[patch], title="Agente")
+# Utility line
+df_util = df.groupby(["SP","Type"])["Utility"].agg(["mean","std"]).reset_index()
+plot_mean_std(df_util,
+              "Mean Utility ± Standard Deviation per Product",
+              "Utility",
+              "line_mean_utility_std.png")
 
-plt.tight_layout()
-plt.savefig(output_dir / "lineas_ansiedad.png")
-plt.clf()
+# Anxiety line
+df_anx = df_aff.groupby(["SP","Type"])["Anxiety"].agg(["mean","std"]).reset_index()
+plot_mean_std(df_anx,
+              "Mean Anxiety ± Standard Deviation per Product",
+              "Anxiety Level",
+              "line_mean_anxiety_std.png")
 
-# 8) Frustración vs Producto (Media ± Desviación) — sólo afectivos
-df_frus = (
-    df[df["Tipo"] == "Afectivo"]
-    .groupby("SP")["Frustracion"]
-    .agg(["mean", "std"])
-    .reset_index()
-)
+# Frustration line
+df_fru = df_aff.groupby(["SP","Type"])["Frustration"].agg(["mean","std"]).reset_index()
+plot_mean_std(df_fru,
+              "Mean Frustration ± Standard Deviation per Product",
+              "Frustration Level",
+              "line_mean_frustration_std.png")
 
-plt.figure(figsize=(12, 6))
-plt.plot(df_frus["SP"], df_frus["mean"], marker='o', label="Afectivo Media")
-plt.fill_between(
-    df_frus["SP"],
-    df_frus["mean"] - df_frus["std"],
-    df_frus["mean"] + df_frus["std"],
-    alpha=0.3
-)
-plt.title("Media y Desviación Estándar de la Frustración por Producto Subastado")
-plt.xlabel("Producto")
-plt.ylabel("Frustración")
-plt.xticks(sorted(df_frus["SP"]))
-plt.grid(True)
-plt.legend(title="Agente")  # Cambiado
-plt.tight_layout()
-plt.savefig(output_dir / "lineas_frustracion.png")
-plt.clf()  
+# SUMMARY TABLE
+cols_to_summarize = ['Reserve', 'Utility', 'Anxiety', 'Frustration']
 
-# --- TABLA DE RESUMEN POR TIPO DE AGENTE ---
-cols_to_summarize = ['Reserva', 'Utilidad', 'Ansiedad', 'Frustracion']
-
-df_summary_tipo = (
+df_summary = (
     df
-    .groupby('Tipo')[cols_to_summarize]
+    .groupby('Type')[cols_to_summarize]
     .agg(['min', 'max', 'mean', 'std'])
 )
 
-# Aplanar multi-índice de columnas
-df_summary_tipo.columns = ['_'.join(col) for col in df_summary_tipo.columns]
-df_summary_tipo = df_summary_tipo.reset_index()
+df_summary.columns = ['_'.join(col) for col in df_summary.columns]
+df_summary = df_summary.reset_index()
 
-# Guardar o mostrar
-df_summary_tipo.to_csv(output_dir / "tabla_resumen.csv", index=False)
-print(df_summary_tipo)
+summary_path = output_dir / "summary_statistics_by_type.csv"
+df_summary.to_csv(summary_path, index=False)
+
+print("All graphs generated successfully.")
+print(f"Output directory: {output_dir}")

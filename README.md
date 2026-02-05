@@ -1,89 +1,140 @@
-# Auction System DEVS Simulation
+Auction System DEVS Simulation
 
-This repository contains the autonomous intelligent purchasing system model under the DEVS formalism to simulate an auction scenario with multiple affective and rational agents.
+This repository contains an autonomous intelligent purchasing system modeled under the DEVS formalism to simulate an auction scenario with multiple affective and rational agents.
 
-## Requirements
+Requirements
 
-* Windows, Linux o macOS
-* Cadmium Simulation Environment
-* Python 3.x
-* Dependencias de Python: `pandas`, `matplotlib`
+Windows, Linux, or macOS
 
-## Folder structure
+Cadmium Simulation Environment
 
-```text
-C:/Cadmium-Simulation-Environment/DEVS-Models/Auction System/
+Python 3.x
+
+Python dependencies: pandas, matplotlib, seaborn, numpy
+
+Folder Structure
+C:/Cadmium-Simulation-Environment/DEVS-Models/DEVS_SMART_AUCTION/
 │
-├─ run_auction.sh              # Ejecutable principal de la simulación
+├─ run_auction.sh              # Main simulation and analysis script
 ├─ casos_de_estudio/
-│   ├─ caso_de_estudio_{n}/    # Carpetas de salida numeradas donde n = {1, 2}
-│       ├─ messages/           # Registros de mensajes intercambiados
-│       └─ states/             # Registros de estados de los agentes
-```
+│   ├─ caso_de_estudio_{n}/    # Numbered output folders where n = {1,2,...}
+│       ├─ messages/           # Logs of messages exchanged between agents
+│       └─ states/             # Logs of agent states during simulation
+├─ graphics/
+│   ├─ CS.py                   # Statistical analysis (boxplots + line plots)
+│   └─ CS_BARRAS.py            # Purchase aggregation (bar charts)
 
-## Simulation execution
-
-### 1. Position yourself in the project folder
-
-```bash
+Running the Simulation
+1. Navigate to the project folder
 cd "C:/Cadmium-Simulation-Environment/DEVS-Models/DEVS_SMART_AUCTION"
-```
 
-### 2. Run the simulator
-
-```bash
-./run_auction -a <number of affective agents> -r <number of rational agents> -l <minimum budget> -h <maximum budget>
-```
-
-* **-a**: number of affective agents in the auction
-* **-r**: number of rational agents in the auction
-* **-l**: minimum budget (lower bound) of each agent
-* **-h**: maximum budget (upper bound) of each agent
-
-### 3. Example
-
-```bash
-./run_auction -a 5 -r 10 -n 10 -l 100 -h 500
-```
-
-This simulates an auction with 5 affective agents, 10 rational agents, with budgets between 100 and 500, and saves the records in `casos_de_estudio/caso_de_estudio_2/`.
+2. Run the simulator
+./run_auction.sh -a <affective_agents> -r <rational_agents> -l <min_budget> -u <max_budget>
 
 
-942 / 5.000
-## Viewing Simulation Results
+Parameters
 
-After running the simulation, you will find two main folders within each case study:
+-a: Number of affective agents
 
-* `messages/`: Contains logs of all messages exchanged between agents.
-* `states/`: Contains logs of the internal states of each agent.
+-r: Number of rational agents
 
-## Viewing Graphics
+-l: Minimum budget (lower bound) for each agent
 
-You can view the results using two Python scripts:
+-u: Maximum budget (upper bound) for each agent
 
-* `CS.py`: Generates line and box plots.
-* `CS_BARRAS.py`: Generates bar charts.
+3. Example
+./run_auction.sh -a 3 -r 3 -l 700 -u 800
 
-To do this:
 
-1. Go to the `graphics` directory, located in the main branch of the repository.
+This runs 100 auction simulations with 3 affective agents and 3 rational agents. Budgets range from 700 to 800.
 
-2. Run the scripts with Python:
+Automatic Output Generation
 
-```bash
-cd graphics
-python CS.py
-python CS_BARRAS.py
+At the end of the simulation, the system automatically:
 
-## Notes
+Parses the generated states logs
 
-* If you clone the repository to another system, using relative paths is fine:
+Builds statistical datasets
 
-```bash
-cd "Auction System"
-```
-* Make sure you have the Python dependencies installed:
+Generates all graphs
 
-```bash
-pip install pandas matplotlib, seaborn, glob
-```
+No manual execution of Python scripts is required.
+
+All results are saved in a new folder inside:
+
+graphics/CS{n}
+
+
+Where {n} corresponds to the case study number.
+
+Generated Datasets
+
+Each run automatically produces:
+
+dataset_final.csv
+Contains per-agent metrics:
+
+Reserve price
+
+Utility
+
+Anxiety (affective agents only)
+
+Frustration (affective agents only)
+
+dataset_purchases.csv
+Total number of purchases per product, separated by agent type.
+
+summary_statistics_by_type.csv
+Descriptive statistics (min, max, mean, std) grouped by agent type.
+
+Generated Graphs
+
+The following visualizations are automatically created:
+
+Boxplots
+
+Reserve price distribution per product
+
+Utility distribution per product
+
+Anxiety distribution (affective agents)
+
+Frustration distribution (affective agents)
+
+Line plots (Mean ± Standard Deviation)
+
+Reserve price per product
+
+Utility per product
+
+Anxiety per product (affective agents)
+
+Frustration per product (affective agents)
+
+Bar chart
+
+Number of purchases per product, comparing affective vs rational agents
+
+All graphs are saved as .png files inside the corresponding graphics/CS{n} folder.
+
+Simulation Logs
+
+Inside each case study folder:
+
+messages/ — Interaction logs between agents
+
+states/ — Internal state logs used for statistical processing
+
+These raw files are the input for the automatic analysis stage.
+
+Notes
+
+The project uses relative paths, so it can be cloned and executed on another machine without modifying the code.
+
+Make sure Python and required libraries are installed:
+
+pip install pandas matplotlib seaborn numpy
+
+
+If graphs are not generated, verify that Python is correctly installed and accessible from the system path.

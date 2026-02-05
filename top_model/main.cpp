@@ -25,11 +25,45 @@
 #include <random>
 #include <unistd.h> // for getopt
 #include <cstdlib>  // for atoi, atof
+#include <limits>
+#include <stdexcept>
 
 using namespace std;
 using namespace cadmium;
 using namespace cadmium::basic_models::pdevs;
 using TIME = NDTime;
+
+
+// validation func
+int parse_int_strict(const char* arg, const std::string& name) {
+    try {
+        size_t pos;
+        int value = std::stoi(arg, &pos);
+
+        if (pos != std::string(arg).length())
+            throw std::invalid_argument("extra characters");
+
+        return value;
+    } catch (...) {
+        std::cerr << "Error: parameter " << name << " must be a valid integer. Received: " << arg << "\n";
+        exit(1);
+    }
+}
+
+float parse_float_strict(const char* arg, const std::string& name) {
+    try {
+        size_t pos;
+        float value = std::stof(arg, &pos);
+
+        if (pos != std::string(arg).length())
+            throw std::invalid_argument("extra characters");
+
+        return value;
+    } catch (...) {
+        std::cerr << "Error: parameter " << name << " must be a valid number. Received: " << arg << "\n";
+        exit(1);
+    }
+}
 
 float generateBudget(float lower, float upper)
 {
@@ -64,43 +98,69 @@ public:
 
 int main(int argc, char **argv)
 {
-
-    // 1) DEFAULT VALUES
+    // MAIN ARGUMENT PARSING
     int num_affective_clients = -1;
-    int num_rational_clients = -1;
+    int num_rational_clients  = -1;
     float P_MIN = -1.0f;
     float P_MAX = -1.0f;
-    const std::string input_file = argv[9];
-    const std::string run_id = argv[10];
-    int output_dir = 0;
 
-    // 2) Options parsing
     int opt;
-    while ((opt = getopt(argc, argv, "a:r:l:u:p:")) != -1)
+    while ((opt = getopt(argc, argv, "a:r:l:u:")) != -1)
     {
         switch (opt)
         {
-        case 'a':
-            num_affective_clients = std::atoi(optarg);
-            break;
-        case 'r':
-            num_rational_clients = std::atoi(optarg);
-            break;
-        case 'l':
-            P_MIN = std::atof(optarg);
-            break;
-        case 'u':
-            P_MAX = std::atof(optarg);
-            break;
-        default:
-            std::cerr << "Uso: " << argv[0]
-                      << " -a num_affectivos -r num_racionales -l Pmin -u Pmax path_input run_id\n";
-            return 1;
+            case 'a':
+                num_affective_clients = parse_int_strict(optarg, "-a");
+                break;
+            case 'r':
+                num_rational_clients = parse_int_strict(optarg, "-r");
+                break;
+            case 'l':
+                P_MIN = parse_float_strict(optarg, "-l");
+                break;
+            case 'u':
+                P_MAX = parse_float_strict(optarg, "-u");
+                break;
+            default:
+                std::cerr << "Uso: " << argv[0]
+                        << " -a num_afectivos -r num_racionales -l Pmin -u Pmax input_file run_id\n";
+                return 1;
         }
     }
 
-    //  DEFINE OUTPUT DIRECTORY
-    output_dir = (num_affective_clients > 1 || num_rational_clients > 1) ? 2 : 1;
+    // check number of flags
+    if (num_affective_clients < 0 || num_rational_clients < 0 || P_MIN < 0 || P_MAX < 0) {
+        std::cerr << "Error: missing required parameters.\n";
+        std::cerr << "Uso: " << argv[0]
+                << " -a num_afectivos -r num_racionales -l Pmin -u Pmax input_file run_id\n";
+        return 1;
+    }
+
+    // check ranges
+    if (num_affective_clients == 0 && num_rational_clients == 0) {
+        std::cerr << "Error: At least one client is required.\n";
+        return 1;
+    }
+
+    if (P_MIN >= P_MAX) {
+        std::cerr << "Error: Pmin must be less than Pmax. Received: "
+                << P_MIN << " >= " << P_MAX << "\n";
+        return 1;
+    }
+
+    // posicional args
+    if (optind + 2 > argc) {
+        std::cerr << "Error: missing input_file or run_id.\n";
+        std::cerr << "Uso: " << argv[0]
+                << " -a num_afectivos -r num_racionales -l Pmin -u Pmax input_file run_id\n";
+        return 1;
+    }
+
+    std::string input_file = argv[optind];
+    std::string run_id     = argv[optind + 1];
+
+    // output directory
+    int output_dir = (num_affective_clients > 1 || num_rational_clients > 1) ? 2 : 1;
     std::string base_dir = "../casos_de_estudio/caso_de_estudio_" + std::to_string(output_dir);
 
     // output paths

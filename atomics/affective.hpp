@@ -126,16 +126,18 @@ public:
     void updateFrustration(float winner, int clientID, Emotion &frustration)
     {
         const float MAX_F = 10.0f;
+        const float wd = 1.5f;
+        const float wi = 1.5f;
 
         if (winner == clientID)
         {
             float dec = randDec(gen);
-            frustration.real = max(0.0f, (frustration.real - dec * 1.5f));
+            frustration.real = max(0.0f, (frustration.real - dec * wd));
         }
         else
         {
             float inc = randInc(gen);
-            frustration.real = min(MAX_F, (frustration.real + inc * 1.5f));
+            frustration.real = min(MAX_F, (frustration.real + inc * wi));
         }
 
         frustration.scaled = roundTo(normalize(frustration.real, 0, MAX_F), 3);

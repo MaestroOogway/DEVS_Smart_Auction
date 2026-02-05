@@ -47,5 +47,6 @@
         "unordered_set": "cpp",
         "set": "cpp",
         "iomanip": "cpp"
-    }
+    },
+    "makefile.configureOnOpen": false
 }

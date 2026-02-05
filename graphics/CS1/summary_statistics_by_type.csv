@@ -1,0 +1,3 @@
+Type,Reserve_min,Reserve_max,Reserve_mean,Reserve_std,Utility_min,Utility_max,Utility_mean,Utility_std,Anxiety_min,Anxiety_max,Anxiety_mean,Anxiety_std,Frustration_min,Frustration_max,Frustration_mean,Frustration_std
+Affective,1.35,437.0,146.44983,87.30116299071068,0.0,0.2,0.04297347,0.035138261269792005,0.0,1.0,0.78472831,0.36705109817842224,0.0,1.0,0.33215583,0.24313263882122285
+Rational,0.95,638.0,154.76292,117.44625018772103,0.0,0.28,0.027593790000000003,0.03980241509988664,,,,,,,,

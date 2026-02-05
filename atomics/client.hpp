@@ -80,7 +80,7 @@ public:
     {
         std::seed_seq seq{getSharedSeed()};
         std::mt19937 gen(seq);
-        std::uniform_real_distribution<float> dis(0.10f, 0.99f);
+        std::uniform_real_distribution<float> dis(0.0f, 1.0f);
 
         vector<Alphas> alphas(100);
         for (int i = 0; i < 100; ++i)
@@ -96,7 +96,7 @@ public:
     {
         std::seed_seq seq{getSharedSeed(), static_cast<unsigned int>(state.agentID)};
         std::mt19937 gen(seq);
-        std::uniform_real_distribution<float> dis(0.10f, 0.99f);
+        std::uniform_real_distribution<float> dis(0.0f, 1.0f);
 
         vector<Alphas> alphas(100);
         for (int i = 0; i < 100; ++i)
@@ -227,9 +227,9 @@ public:
         state.waitingNextProduct = false;
         state.purchasedProducts.clear();
         //Case 1 : Base case when agents have the same interest for products 
-        state.alphas = generateSameAlphas();
+        //state.alphas = generateSameAlphas();
         //Case 2 : Diferent alphas for all agents 
-        //state.alphas = generateAlphasPerAgent();
+        state.alphas = generateAlphasPerAgent();
         state.utility.real = initialUtility();
         state.utility.scaled = normalize(state.utility.real, initialUtility(), maxUtility(state.alphas, getRandomProducts()));
         state.reservePrices = initialReservePrices(state.alphas, getRandomProducts(), state.totalBudget);

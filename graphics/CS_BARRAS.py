@@ -1,107 +1,114 @@
-import os, re
+import os, re, sys
+from pathlib import Path
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
-from glob import glob
+from matplotlib.ticker import MultipleLocator
 
-# ===========  A) RUTAS  ===========
+# Check arguments
+if len(sys.argv) != 3:
+    print("Usage: python CS_BARRAS.py <data_path> <output_graphics_path>")
+    sys.exit(1)
 
-ruta_estados = "C:/Cadmium-Simulation-Environment/DEVS-Models/Auction System/casos_de_estudio/caso_de_estudio_1/states"
-archivos = sorted(glob(os.path.join(ruta_estados, "ABP_output_state_*.csv")))
+# Paths
+data_path = Path(sys.argv[1]) / "states"
+output_dir = Path(sys.argv[2])
+output_dir.mkdir(parents=True, exist_ok=True)
 
-output_dir = "C:/Cadmium-Simulation-Environment/DEVS-Models/Auction System/graphics/CS1"
-os.makedirs(output_dir, exist_ok=True)
+files = sorted(data_path.glob("ABP_output_state_*.csv"))
 
-# ===========  B) Extraer Productos Comprados ===========
+# Number of products in simulation
+N_PRODUCTS = 10
 
-N_PRODUCTOS = 10  # número real de productos
+# Pattern to extract purchase vector
 pat_purchased = re.compile(
     r"Purchased:\s*\[\s*([01]" +
-    r"(?:\s*,\s*[01]){" + str(N_PRODUCTOS-1) + r"})\s*\]"
+    r"(?:\s*,\s*[01]){" + str(N_PRODUCTS-1) + r"})\s*\]"
 )
 
-# ===========  C) INICIALIZACIÓN DE ACUMULADORES  ===========
+# Global accumulators
+purchases_affective = [0] * N_PRODUCTS
+purchases_rational  = [0] * N_PRODUCTS
 
-# Un acumulador para cada categoría, de longitud N_PRODUCTOS
-compras_afectivo = [0]*N_PRODUCTOS
-compras_racional = [0]*N_PRODUCTOS
+# Process each simulation file
+for file_path in files:
+    latest_affectives = {}   # agent_id -> last purchase vector
+    latest_rationals  = {}
 
-# ===========  D) PROCESAMIENTO DE CADA ARCHIVO  ===========
-
-for ruta in archivos:
-    # Diccionarios para guardar sólo el ÚLTIMO vector de cada agente
-    latest_afectives = {}   # clave: IdAgent (int), valor: lista de 0/1
-    latest_racionals  = {}
-
-    with open(ruta, "r", encoding="utf-8") as f:
-        for linea in f:
-            linea = linea.strip()
-            if not linea:
+    with open(file_path, "r", encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line:
                 continue
 
-            # Capturar el modelo y el IdAgent
-            # Ejemplo de línea: "State for model affective_3 is  IdAgent: 3 | ... Purchased: [...]"
-            m_mod = re.match(r"State for model (affective|rational)_(\d+)", linea)
+            # Detect agent type and ID
+            m_mod = re.match(r"State for model (affective|rational)_(\d+)", line)
             if not m_mod:
                 continue
-            tipo, agent_id = m_mod.group(1), int(m_mod.group(2))
 
-            # buscar el patrón Purchased
-            m_pur = pat_purchased.search(linea)
+            agent_type, agent_id = m_mod.group(1), int(m_mod.group(2))
+
+            # Extract purchase vector
+            m_pur = pat_purchased.search(line)
             if not m_pur:
                 continue
 
             vector = [int(x) for x in m_pur.group(1).split(",")]
 
-            # Sobrescribir último vector para este agente
-            if tipo == "affective":
-                latest_afectives[agent_id] = vector
-            else:  # rational
-                latest_racionals[agent_id] = vector
+            # Keep only the LAST purchase vector per agent
+            if agent_type == "affective":
+                latest_affectives[agent_id] = vector
+            else:
+                latest_rationals[agent_id] = vector
 
-    # Comprobar que al menos un agente de cada tipo tenga un vector final
-    if not latest_afectives or not latest_racionals:
-        print(f"faltan agentes en {os.path.basename(ruta)}")
+    # Ensure both types appear
+    if not latest_affectives or not latest_rationals:
+        print(f"⚠ Missing agents in {os.path.basename(file_path)}")
         continue
 
-    # Sumar elemento a elemento todos los vectores finales de los agentes de cada tipo
-    combined_aff = [ sum(col) for col in zip(*latest_afectives.values()) ]
-    combined_rat = [ sum(col) for col in zip(*latest_racionals.values()) ]
+    # Sum purchases per product for this run
+    combined_aff = [sum(col) for col in zip(*latest_affectives.values())]
+    combined_rat = [sum(col) for col in zip(*latest_rationals.values())]
 
-    # Acumular al total global
-    for i in range(N_PRODUCTOS):
-        compras_afectivo[i] += combined_aff[i]
-        compras_racional[i]  += combined_rat[i]
+    # Accumulate globally
+    for i in range(N_PRODUCTS):
+        purchases_affective[i] += combined_aff[i]
+        purchases_rational[i]  += combined_rat[i]
 
-# ===========  E) GUARDAR EN CSV ===========
-
-productos = [i+1 for i in range(N_PRODUCTOS)]
+# Save dataset
+products = [i+1 for i in range(N_PRODUCTS)]
 df = pd.DataFrame({
-    "Producto": productos,
-    "Compras_Afectivo": compras_afectivo,
-    "Compras_Racional": compras_racional
+    "Product": products,
+    "Affective_Purchases": purchases_affective,
+    "Rational_Purchases": purchases_rational
 })
-csv_path = os.path.join(output_dir, "dataset_compras.csv")
+
+csv_path = output_dir / "dataset_purchases.csv"
 df.to_csv(csv_path, index=False)
-print(f"CSV guardado en: {csv_path}")
+print(f"Dataset purchases: {csv_path}")
 
-# ===========  F) GRÁFICO DE BARRAS DUAL  ===========
-
-indices = np.arange(N_PRODUCTOS)
-ancho = 0.35
+# BAR CHART
+indices = np.arange(N_PRODUCTS)
+bar_width = 0.35
 
 plt.figure(figsize=(12,6))
-plt.bar(indices - ancho/2, compras_afectivo, width=ancho, label="Afectivo", edgecolor="black")
-plt.bar(indices + ancho/2, compras_racional,  width=ancho, label="Racional",  edgecolor="black")
+plt.bar(indices - bar_width/2, purchases_affective, width=bar_width,
+        label="Affective", edgecolor="black")
+plt.bar(indices + bar_width/2, purchases_rational, width=bar_width,
+        label="Rational", edgecolor="black")
 
-plt.xticks(indices, productos)
-plt.xlabel("Producto")
-plt.ylabel("Veces comprado")
-plt.title("Barras Dual de la Cantidad de Compras por Producto Subastado")
-plt.legend(title="Agente")
+plt.xticks(indices, products)
+plt.xlabel("Auctioned Product")
+plt.ylabel("Number of Purchases")
+ax = plt.gca()
+ax.yaxis.set_major_locator(MultipleLocator(10))
+plt.title("Number of Purchases per Product by Agent Type")
+plt.legend(title="Agent Type")
 plt.tight_layout()
 
-img_path = os.path.join(output_dir, "barras_cantidad_compras.png")
+img_path = output_dir / "barplot_purchases_per_product.png"
 plt.savefig(img_path)
 plt.close()
-print(f"Gráfico guardado en: {img_path}")
+
+print(f"Bar chart saved: {img_path}")
+print(f"All bar graphs generated successfully in: {output_dir}")
