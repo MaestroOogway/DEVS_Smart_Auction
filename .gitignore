@@ -1,2 +1,11 @@
+bin/
+build/
+casos_de_estudio/
+simulation_results/
 dataset/datasetProducts/
 dataset/amazon-products-dataset.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.vscode/

@@ -17,6 +17,16 @@
 #include "../atomics/affective.hpp"
 #include "../atomics/auctioneer.hpp"
 #include "../atomics/rational.hpp"
+// Optional variants, selected at compile time; without these macros the base model is built.
+#if defined(SMART_HEURISTICA) && (SMART_HEURISTICA != 0)
+#include "../atomics/heuristicas.hpp"
+#endif
+#if defined(SMART_HEURISTICA) && (SMART_HEURISTICA == 3) // fixed schedule
+#include "../atomics/plan_fijo.hpp"
+#endif
+#if defined(SMART_CIERRE_ALT) && (SMART_CIERRE_ALT != 0)
+#include "../atomics/auctioneer_cierre_alt.hpp"
+#endif
 
 // C++ headers
 #include <iostream>
@@ -67,8 +77,18 @@ float parse_float_strict(const char* arg, const std::string& name) {
 
 float generateBudget(float lower, float upper)
 {
-    static std::mt19937 rng(std::chrono::high_resolution_clock::now().time_since_epoch().count());
-    std::uniform_real_distribution<float> dist(lower, upper); // Presupuestos-> caso 1: 700-800; caso 2: 1600-1700;
+    static bool seeded = false;
+    static std::mt19937 rng;
+    if (!seeded) {
+        const char* env = std::getenv("SMART_SEED");
+        unsigned int seed = 123u;
+        if (env != nullptr) {
+            try { seed = static_cast<unsigned int>(std::stoul(std::string(env))); } catch (...) { seed = 123u; }
+        }
+        rng.seed(seed + 104729u);
+        seeded = true;
+    }
+    std::uniform_real_distribution<float> dist(lower, upper);
     return dist(rng);
 }
 
@@ -147,6 +167,12 @@ int main(int argc, char **argv)
                 << P_MIN << " >= " << P_MAX << "\n";
         return 1;
     }
+#if defined(SMART_HEURISTICA) && (SMART_HEURISTICA != 0)
+    if (num_affective_clients != 0 || num_rational_clients < 1) {
+        std::cerr << "Error: SMART_HEURISTICA requires -a 0 and -r >= 1 (agent 1 applies the heuristic).\n";
+        return 1;
+    }
+#endif
 
     // posicional args
     if (optind + 2 > argc) {
@@ -173,7 +199,11 @@ int main(int argc, char **argv)
 
     shared_ptr<dynamic::modeling::model> input_reader = dynamic::translate::make_dynamic_atomic_model<InputReader_initialPI_t, TIME, const char *>("input_reader", move(i_input));
     /****** Auctioneer Instantiation *******************/
+#if defined(SMART_CIERRE_ALT) && (SMART_CIERRE_ALT != 0)
+    shared_ptr<dynamic::modeling::model> auctioneer_model = dynamic::translate::make_dynamic_atomic_model<AuctioneerCierreAlt, TIME>("auctioneer_model");
+#else
     shared_ptr<dynamic::modeling::model> auctioneer_model = dynamic::translate::make_dynamic_atomic_model<Auctioneer, TIME>("auctioneer_model");
+#endif
     /****** Dynamic Instantiation of Affective and Rational Clients *******************/
     vector<shared_ptr<dynamic::modeling::model>> affective_clients;
     vector<shared_ptr<dynamic::modeling::model>> rational_clients;
@@ -187,6 +217,21 @@ int main(int argc, char **argv)
     for (int i = num_affective_clients + 1; i <= num_rational_clients + num_affective_clients; i++)
     {
         float randomBudget = generateBudget(P_MIN, P_MAX);
+#if defined(SMART_HEURISTICA) && (SMART_HEURISTICA != 0)
+        if (i == 1) // agent 1 applies the heuristic (same budget and interests as a rational agent 1)
+        {
+#if SMART_HEURISTICA == 1
+            rational_clients.push_back(dynamic::translate::make_dynamic_atomic_model<Shading, TIME, int, float>("shading_" + to_string(i), move(i), move(randomBudget)));
+#elif SMART_HEURISTICA == 2
+            rational_clients.push_back(dynamic::translate::make_dynamic_atomic_model<RandomHeur, TIME, int, float>("random_" + to_string(i), move(i), move(randomBudget)));
+#elif SMART_HEURISTICA == 3
+            rational_clients.push_back(dynamic::translate::make_dynamic_atomic_model<PlanFijo, TIME, int, float>("planfijo_" + to_string(i), move(i), move(randomBudget)));
+#else
+#error "SMART_HEURISTICA must be 0, 1 (shading), 2 (random) or 3 (fixed schedule)"
+#endif
+            continue;
+        }
+#endif
         rational_clients.push_back(dynamic::translate::make_dynamic_atomic_model<Rational, TIME, int, float>("rational_" + to_string(i), move(i), move(randomBudget)));
     }
 

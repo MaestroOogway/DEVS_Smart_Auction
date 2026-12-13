@@ -1,0 +1,106 @@
+{
+ "pmin": 600,
+ "pmax": 700,
+ "cflags_base": "-std=c++17 -O0 -Wall -Wextra",
+ "nota_flags": "run_experiments.py adds to cflags_base the macros of each configuration, -include set, -isystem <Boost> and -ffp-contract=off.",
+ "nota_semillas": "SMART_SEED = seed of the replication; internal offsets: products +7919, budgets +104729, affective +314159, interests seed_seq{SMART_SEED, agentID}.",
+ "bloque": "b03_heuristicas",
+ "descripcion": "Heuristic baselines: agent 1 = strategy, agent 2 = rational; 5 strategies x 100 replications with common seeds (9001-9100). Threshold-jump and budget preservation are the Rational class unchanged.",
+ "product_count": 10,
+ "lote": 100,
+ "configuraciones": [
+  {
+   "id": "full_affective",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.4f",
+    "AFFECTIVE_WF": "0.4f"
+   },
+   "semillas": [
+    9001,
+    9100
+   ],
+   "tratamiento": {
+    "1": "Full affective",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "fixed_aggressive",
+   "a": 0,
+   "r": 2,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "0",
+    "AFFECTIVE_USE_FRUSTRATION": "0"
+   },
+   "semillas": [
+    9001,
+    9100
+   ],
+   "tratamiento": {
+    "1": "Threshold-jump aggressive",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "conservative_shading",
+   "a": 0,
+   "r": 2,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "0",
+    "AFFECTIVE_USE_FRUSTRATION": "0",
+    "SMART_HEURISTICA": "1",
+    "HEUR_SHADING_THETA": "0.85f",
+    "HEUR_RANDOM_SEED_OFFSET": "1299709u"
+   },
+   "semillas": [
+    9001,
+    9100
+   ],
+   "tratamiento": {
+    "1": "Conservative bid shading",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "random_controlled",
+   "a": 0,
+   "r": 2,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "0",
+    "AFFECTIVE_USE_FRUSTRATION": "0",
+    "SMART_HEURISTICA": "2",
+    "HEUR_SHADING_THETA": "0.85f",
+    "HEUR_RANDOM_SEED_OFFSET": "1299709u"
+   },
+   "semillas": [
+    9001,
+    9100
+   ],
+   "tratamiento": {
+    "1": "Random controlled",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "rational_preservation",
+   "a": 0,
+   "r": 2,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "0",
+    "AFFECTIVE_USE_FRUSTRATION": "0"
+   },
+   "semillas": [
+    9001,
+    9100
+   ],
+   "tratamiento": {
+    "1": "Budget preservation",
+    "2": "Rational competitor"
+   }
+  }
+ ]
+}

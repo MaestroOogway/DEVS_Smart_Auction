@@ -20,33 +20,6 @@ message.o: data_structures/message.cpp
 	$(CC) -g -c $(CFLAGS) $(INCLUDECADMIUM) $(INCLUDEDESTIMES) \
 	data_structures/message.cpp -o build/message.o
 
-# Compile main_affective_test.cpp
-main_affective_test.o: test/main_affective_test.cpp
-	$(CC) -g -c $(CFLAGS) $(INCLUDECADMIUM) $(INCLUDEDESTIMES) \
-	test/main_affective_test.cpp -o build/main_affective_test.o
-
-# Link files to create the executable
-affective: main_affective_test.o message.o
-	$(CC) -g -o bin/AFFECTIVE_TEST build/main_affective_test.o build/message.o
-
-# Compile main_rational_test.cpp
-main_rational_test.o: test/main_rational_test.cpp
-	$(CC) -g -c $(CFLAGS) $(INCLUDECADMIUM) $(INCLUDEDESTIMES) \
-	test/main_rational_test.cpp -o build/main_rational_test.o
-
-# Link files to create the executable
-rational: main_rational_test.o message.o
-	$(CC) -g -o bin/RATIONAL_TEST build/main_rational_test.o build/message.o
-
-# Compile main_auctioneer_test.cpp
-main_auctioneer_test.o: test/main_auctioneer_test.cpp
-	$(CC) -g -c $(CFLAGS) $(INCLUDECADMIUM) $(INCLUDEDESTIMES) \
-	test/main_auctioneer_test.cpp -o build/main_auctioneer_test.o
-
-# Link files to create the executable
-auctioneer: main_auctioneer_test.o message.o
-	$(CC) -g -o bin/AUCTIONEER_TEST build/main_auctioneer_test.o build/message.o
-
 # Compile main_top.cpp (ABP SIMULATOR)
 main_top.o: top_model/main.cpp
 	$(CC) -g -c $(CFLAGS) $(INCLUDECADMIUM) $(INCLUDEDESTIMES) top_model/main.cpp -o build/main_top.o

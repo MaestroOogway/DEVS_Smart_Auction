@@ -1,0 +1,29 @@
+{
+ "pmin": 600,
+ "pmax": 700,
+ "cflags_base": "-std=c++17 -O0 -Wall -Wextra",
+ "nota_flags": "run_experiments.py adds to cflags_base the macros of each configuration, -include set, -isystem <Boost> and -ffp-contract=off.",
+ "nota_semillas": "SMART_SEED = seed of the replication; internal offsets: products +7919, budgets +104729, affective +314159, interests seed_seq{SMART_SEED, agentID}.",
+ "bloque": "b06_apendice",
+ "descripcion": "Scale 100 x 50: 25 affective + 25 rational agents, 100 products, 500 replications, seeds 76001-76500.",
+ "product_count": 100,
+ "lote": 25,
+ "configuraciones": [
+  {
+   "id": "appendix_scale_100p_50a",
+   "a": 25,
+   "r": 25,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.4f",
+    "AFFECTIVE_WF": "0.4f"
+   },
+   "semillas": [
+    76001,
+    76500
+   ],
+   "tratamiento": {}
+  }
+ ]
+}

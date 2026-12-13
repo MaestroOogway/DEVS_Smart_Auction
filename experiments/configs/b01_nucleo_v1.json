@@ -1,0 +1,87 @@
+{
+ "pmin": 600,
+ "pmax": 700,
+ "cflags_base": "-std=c++17 -O0 -Wall -Wextra",
+ "nota_flags": "run_experiments.py adds to cflags_base the macros of each configuration, -include set, -isystem <Boost> and -ffp-contract=off.",
+ "nota_semillas": "SMART_SEED = seed of the replication; internal offsets: products +7919, budgets +104729, affective +314159, interests seed_seq{SMART_SEED, agentID}.",
+ "bloque": "b01_nucleo",
+ "descripcion": "Core experiment: 4 specifications x 100 replications, 10 products, 2 agents.",
+ "product_count": 10,
+ "lote": 100,
+ "configuraciones": [
+  {
+   "id": "rational_benchmark",
+   "a": 0,
+   "r": 2,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "0",
+    "AFFECTIVE_USE_FRUSTRATION": "0"
+   },
+   "semillas": [
+    1,
+    100
+   ],
+   "tratamiento": {
+    "1": "Rational benchmark",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "anxiety_only",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "0",
+    "AFFECTIVE_WA": "0.4f",
+    "AFFECTIVE_WF": "0.0f"
+   },
+   "semillas": [
+    1,
+    100
+   ],
+   "tratamiento": {
+    "1": "Anxiety-only affective",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "frustration_only",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "0",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.0f",
+    "AFFECTIVE_WF": "0.4f"
+   },
+   "semillas": [
+    1,
+    100
+   ],
+   "tratamiento": {
+    "1": "Frustration-only affective",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "full_affective",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.4f",
+    "AFFECTIVE_WF": "0.4f"
+   },
+   "semillas": [
+    1,
+    100
+   ],
+   "tratamiento": {
+    "1": "Full affective",
+    "2": "Rational competitor"
+   }
+  }
+ ]
+}

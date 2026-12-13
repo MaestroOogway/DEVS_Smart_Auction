@@ -15,9 +15,34 @@
 using namespace cadmium;
 using namespace std;
 
+#ifndef AFFECTIVE_USE_ANXIETY
+#define AFFECTIVE_USE_ANXIETY 1
+#endif
+#ifndef AFFECTIVE_USE_FRUSTRATION
+#define AFFECTIVE_USE_FRUSTRATION 1
+#endif
+#ifndef AFFECTIVE_WA
+#define AFFECTIVE_WA 0.4f
+#endif
+#ifndef AFFECTIVE_WF
+#define AFFECTIVE_WF 0.4f
+#endif
+#ifndef AFFECTIVE_MAX_A
+#define AFFECTIVE_MAX_A 10.0f
+#endif
+#ifndef AFFECTIVE_MAX_F
+#define AFFECTIVE_MAX_F 10.0f
+#endif
+inline float effective_anxiety_component(const Emotion& anxiety) {
+    return AFFECTIVE_USE_ANXIETY ? anxiety.scaled : 0.0f;
+}
+inline float effective_frustration_component(const Emotion& frustration) {
+    return AFFECTIVE_USE_FRUSTRATION ? frustration.scaled : 0.0f;
+}
+
 // Random generators for affective updates
-inline static std::random_device rd;
-inline static std::mt19937 gen(rd());
+inline unsigned int affective_rng_seed(){ const char* env=std::getenv("SMART_SEED"); if(!env) return 24681357u; try { return static_cast<unsigned int>(std::stoul(std::string(env))) + 314159u; } catch(...) { return 24681357u; }}
+inline static std::mt19937 gen(affective_rng_seed());
 inline static std::uniform_real_distribution<float> randInc(1.0f, 1.2f);
 inline static std::uniform_real_distribution<float> randDec(0.3f, 0.5f);
 
@@ -63,11 +88,9 @@ public:
         if (it != alphas.end())
         {
             float alphaOriginal = it->alpha;
-            float alphaAdjusted = alphaOriginal * (1.0f + anxiety.scaled + frustration.scaled);
+            float alphaAdjusted = alphaOriginal * (1.0f + effective_anxiety_component(anxiety) + effective_frustration_component(frustration));
             float resultado;
-            float weightA = 0.4f;
-            float weightF = 0.4f;
-            float penalty = weightA * anxiety.scaled + weightF * frustration.scaled;
+            float penalty = AFFECTIVE_WA * effective_anxiety_component(anxiety) + AFFECTIVE_WF * effective_frustration_component(frustration);
 
             if (win == 1)
             {
@@ -102,7 +125,7 @@ public:
             auto it = find_if(alphas.begin(), alphas.end(), [id](const Alphas &a) { return a.id == id; });
             if (it != alphas.end())
             {
-                float adjustedAlpha = (id == subastadoID) ? it->alpha * (1.0 + anxiety.scaled + frustration.scaled) : it->alpha;
+                float adjustedAlpha = (id == subastadoID) ? it->alpha * (1.0f + effective_anxiety_component(anxiety) + effective_frustration_component(frustration)) : it->alpha;
                 alphaAdjustedMap[id] = adjustedAlpha;
                 totalAlpha += adjustedAlpha;
             }
@@ -125,7 +148,8 @@ public:
     // Update frustration based on auction result
     void updateFrustration(float winner, int clientID, Emotion &frustration)
     {
-        const float MAX_F = 10.0f;
+        if (!AFFECTIVE_USE_FRUSTRATION) { frustration.real = 0.0f; frustration.scaled = 0.0f; return; }
+        const float MAX_F = AFFECTIVE_MAX_F;
         const float wd = 1.5f;
         const float wi = 1.5f;
 
@@ -151,11 +175,12 @@ public:
 
     void updateAnxiety(Emotion &anxiety)
     {
-        const float MAX_A = 10.0f;
+        if (!AFFECTIVE_USE_ANXIETY) { anxiety.real = 0.0f; anxiety.scaled = 0.0f; return; }
+        const float MAX_A = AFFECTIVE_MAX_A;
         uniform_real_distribution<float> dis(1.0f, 1.2f);
         float factor = dis(gen);
         anxiety.real = min(MAX_A, anxiety.real + factor);
-        anxiety.scaled = normalize(anxiety.real, 0, MAX_A);
+        anxiety.scaled = roundTo(normalize(anxiety.real, 0, MAX_A), 3);
     }
 
     // Override reserve price update

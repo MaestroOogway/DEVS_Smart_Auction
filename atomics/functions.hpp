@@ -10,6 +10,9 @@
 #include <numeric>
 #include <math.h>
 #include <cmath>
+#include <cstdlib>
+#include <string>
+#include "compat/libstdcxx_shuffle.hpp" // same product draw on every platform
 
 using namespace std;
 
@@ -34,24 +37,40 @@ float normalize(float value, float minVal, float maxVal)
     return (value - minVal) / (maxVal - minVal);
 }
 
-// Shared seed for reproducibility between rational and affective agents
-unsigned int getSharedSeed() {  
-    static unsigned int seed = 123; // Evaluated only once
-    return seed;
+// Shared seed and product count are externally controlled for reproducible experiments.
+unsigned int getBaseSeed() {
+    const char* env = std::getenv("SMART_SEED");
+    if (env == nullptr) return 123u;
+    try { return static_cast<unsigned int>(std::stoul(std::string(env))); }
+    catch (...) { return 123u; }
 }
 
-// Function to select 10 random numbers out of 100
+unsigned int getSharedSeed() {
+    return getBaseSeed();
+}
+
+int getConfiguredProductCount() {
+    const char* env = std::getenv("SMART_PRODUCT_COUNT");
+    int n = 10;
+    if (env != nullptr) {
+        try { n = std::stoi(std::string(env)); } catch (...) { n = 10; }
+    }
+    if (n < 1) n = 1;
+    if (n > 100) n = 100;
+    return n;
+}
+
 vector<int> getRandomProducts()
 {
-    static vector<int> sharedNumbers; // Initialized only once and reused
+    static vector<int> sharedNumbers;
     if (sharedNumbers.empty())
     {
-        vector<int> numbers(100);                // Generate 100 numbers
-        iota(numbers.begin(), numbers.end(), 1); // Fill with {1, 2, ..., 100}
-        random_device rd;                        // Random device as entropy source
-        mt19937 gen(rd());                       // Mersenne Twister RNG
-        shuffle(numbers.begin(), numbers.end(), gen); // Shuffle the numbers
-        sharedNumbers.assign(numbers.begin(), numbers.begin() + 10); // Take the first 10
+        vector<int> numbers(100);
+        iota(numbers.begin(), numbers.end(), 1);
+        mt19937 gen(getBaseSeed() + 7919u);
+        compat::shuffle_libstdcxx(numbers.begin(), numbers.end(), gen);
+        int n_products = getConfiguredProductCount();
+        sharedNumbers.assign(numbers.begin(), numbers.begin() + n_products);
     }
     return sharedNumbers;
 }

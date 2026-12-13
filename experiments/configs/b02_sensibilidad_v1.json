@@ -1,0 +1,301 @@
+{
+ "pmin": 600,
+ "pmax": 700,
+ "cflags_base": "-std=c++17 -O0 -Wall -Wextra",
+ "nota_flags": "run_experiments.py adds to cflags_base the macros of each configuration, -include set, -isystem <Boost> and -ffp-contract=off.",
+ "nota_semillas": "SMART_SEED = seed of the replication; internal offsets: products +7919, budgets +104729, affective +314159, interests seed_seq{SMART_SEED, agentID}.",
+ "bloque": "b02_sensibilidad",
+ "descripcion": "Local sensitivity: one factor at a time, 12 configurations x 100 replications, (1, 1) agents, 10 products. The three levels of each factor share their seeds.",
+ "product_count": 10,
+ "lote": 100,
+ "configuraciones": [
+  {
+   "id": "A_max_low",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.4f",
+    "AFFECTIVE_WF": "0.4f",
+    "AFFECTIVE_MAX_A": "5.0f",
+    "AFFECTIVE_MAX_F": "10.0f"
+   },
+   "semillas": [
+    1,
+    100
+   ],
+   "factor": "A_max",
+   "nivel": "low",
+   "valor": 5.0,
+   "tratamiento": {
+    "1": "Full affective",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "A_max_baseline",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.4f",
+    "AFFECTIVE_WF": "0.4f",
+    "AFFECTIVE_MAX_A": "10.0f",
+    "AFFECTIVE_MAX_F": "10.0f"
+   },
+   "semillas": [
+    1,
+    100
+   ],
+   "factor": "A_max",
+   "nivel": "baseline",
+   "valor": 10.0,
+   "tratamiento": {
+    "1": "Full affective",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "A_max_high",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.4f",
+    "AFFECTIVE_WF": "0.4f",
+    "AFFECTIVE_MAX_A": "15.0f",
+    "AFFECTIVE_MAX_F": "10.0f"
+   },
+   "semillas": [
+    1,
+    100
+   ],
+   "factor": "A_max",
+   "nivel": "high",
+   "valor": 15.0,
+   "tratamiento": {
+    "1": "Full affective",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "F_max_low",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.4f",
+    "AFFECTIVE_WF": "0.4f",
+    "AFFECTIVE_MAX_A": "10.0f",
+    "AFFECTIVE_MAX_F": "5.0f"
+   },
+   "semillas": [
+    1001,
+    1100
+   ],
+   "factor": "F_max",
+   "nivel": "low",
+   "valor": 5.0,
+   "tratamiento": {
+    "1": "Full affective",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "F_max_baseline",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.4f",
+    "AFFECTIVE_WF": "0.4f",
+    "AFFECTIVE_MAX_A": "10.0f",
+    "AFFECTIVE_MAX_F": "10.0f"
+   },
+   "semillas": [
+    1001,
+    1100
+   ],
+   "factor": "F_max",
+   "nivel": "baseline",
+   "valor": 10.0,
+   "tratamiento": {
+    "1": "Full affective",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "F_max_high",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.4f",
+    "AFFECTIVE_WF": "0.4f",
+    "AFFECTIVE_MAX_A": "10.0f",
+    "AFFECTIVE_MAX_F": "15.0f"
+   },
+   "semillas": [
+    1001,
+    1100
+   ],
+   "factor": "F_max",
+   "nivel": "high",
+   "valor": 15.0,
+   "tratamiento": {
+    "1": "Full affective",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "w_a_low",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.2f",
+    "AFFECTIVE_WF": "0.4f",
+    "AFFECTIVE_MAX_A": "10.0f",
+    "AFFECTIVE_MAX_F": "10.0f"
+   },
+   "semillas": [
+    2001,
+    2100
+   ],
+   "factor": "w_a",
+   "nivel": "low",
+   "valor": 0.2,
+   "tratamiento": {
+    "1": "Full affective",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "w_a_baseline",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.4f",
+    "AFFECTIVE_WF": "0.4f",
+    "AFFECTIVE_MAX_A": "10.0f",
+    "AFFECTIVE_MAX_F": "10.0f"
+   },
+   "semillas": [
+    2001,
+    2100
+   ],
+   "factor": "w_a",
+   "nivel": "baseline",
+   "valor": 0.4,
+   "tratamiento": {
+    "1": "Full affective",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "w_a_high",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.6f",
+    "AFFECTIVE_WF": "0.4f",
+    "AFFECTIVE_MAX_A": "10.0f",
+    "AFFECTIVE_MAX_F": "10.0f"
+   },
+   "semillas": [
+    2001,
+    2100
+   ],
+   "factor": "w_a",
+   "nivel": "high",
+   "valor": 0.6,
+   "tratamiento": {
+    "1": "Full affective",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "w_f_low",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.4f",
+    "AFFECTIVE_WF": "0.2f",
+    "AFFECTIVE_MAX_A": "10.0f",
+    "AFFECTIVE_MAX_F": "10.0f"
+   },
+   "semillas": [
+    3001,
+    3100
+   ],
+   "factor": "w_f",
+   "nivel": "low",
+   "valor": 0.2,
+   "tratamiento": {
+    "1": "Full affective",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "w_f_baseline",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.4f",
+    "AFFECTIVE_WF": "0.4f",
+    "AFFECTIVE_MAX_A": "10.0f",
+    "AFFECTIVE_MAX_F": "10.0f"
+   },
+   "semillas": [
+    3001,
+    3100
+   ],
+   "factor": "w_f",
+   "nivel": "baseline",
+   "valor": 0.4,
+   "tratamiento": {
+    "1": "Full affective",
+    "2": "Rational competitor"
+   }
+  },
+  {
+   "id": "w_f_high",
+   "a": 1,
+   "r": 1,
+   "macros": {
+    "AFFECTIVE_USE_ANXIETY": "1",
+    "AFFECTIVE_USE_FRUSTRATION": "1",
+    "AFFECTIVE_WA": "0.4f",
+    "AFFECTIVE_WF": "0.6f",
+    "AFFECTIVE_MAX_A": "10.0f",
+    "AFFECTIVE_MAX_F": "10.0f"
+   },
+   "semillas": [
+    3001,
+    3100
+   ],
+   "factor": "w_f",
+   "nivel": "high",
+   "valor": 0.6,
+   "tratamiento": {
+    "1": "Full affective",
+    "2": "Rational competitor"
+   }
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "definition": "margin = 0.5 * |mean(full_affective - rational_benchmark)|, focal agent, paired by seed, core experiment",
+ "fraction": 0.5,
+ "margins": {
+  "products_awarded": 0.27,
+  "early_award_concentration": 0.04648809523809524,
+  "late_stage_bidding_capacity": 52.3899265
+ }
+}

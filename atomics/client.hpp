@@ -333,6 +333,7 @@ public:
                 break;
             }
         }
+        os << "| UtilityReal: " << i.utility.real; // log output only; last field of the line
         return os;
     }
 };
